@@ -29473,6 +29473,12 @@ nexus:ControlActivity a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:AIUC1ControlApplicationCategory ;
             owl:onProperty nexus:hasControlApplication ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty nexus:hasRelatedRisk ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom airo:Risk ;
+            owl:onProperty nexus:hasRelatedRisk ],
         dpv:Rule ;
     skos:definition "An obligation, permission, or prohibition for AI system assurance." ;
     skos:inScheme nexus:ai_aiuc .
