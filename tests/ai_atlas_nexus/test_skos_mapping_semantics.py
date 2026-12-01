@@ -1,5 +1,5 @@
-"""The SKOS mapping slots are symmetric or inverse, as the SKOS Reference states (S43, S44),
-and the committed OWL export says so."""
+"""The SKOS mapping slots are symmetric, inverse or transitive, as the SKOS Reference states
+(S43 to S45), and the committed OWL export says so."""
 
 # Standard
 from pathlib import Path
@@ -22,6 +22,14 @@ _SYMMETRIC = {
     "exact_mappings": _SKOS.exactMatch,
     "related_mappings": _SKOS.relatedMatch,
 }
+_CARDINALITIES = (
+    rdflib.OWL.cardinality,
+    rdflib.OWL.minCardinality,
+    rdflib.OWL.maxCardinality,
+    rdflib.OWL.qualifiedCardinality,
+    rdflib.OWL.minQualifiedCardinality,
+    rdflib.OWL.maxQualifiedCardinality,
+)
 
 
 @pytest.fixture(scope="module")
@@ -45,3 +53,19 @@ def test_mapping_slot_is_symmetric(slot_name, schema, owl_graph):
 def test_broad_mappings_is_the_inverse_of_narrow_mappings(schema, owl_graph):
     assert schema.get_slot("broad_mappings").inverse == "narrow_mappings"
     assert (_SKOS.broadMatch, rdflib.OWL.inverseOf, _SKOS.narrowMatch) in owl_graph
+
+
+def test_exact_mappings_is_transitive(schema, owl_graph):
+    assert schema.get_slot("exact_mappings").transitive
+    assert (_SKOS.exactMatch, rdflib.RDF.type, rdflib.OWL.TransitiveProperty) in owl_graph
+
+
+def test_no_cardinality_restriction_on_a_transitive_property(owl_graph):
+    """OWL 2 DL allows cardinality restrictions only on simple properties."""
+    transitive = set(owl_graph.subjects(rdflib.RDF.type, rdflib.OWL.TransitiveProperty))
+    restricted = {
+        owl_graph.value(restriction, rdflib.OWL.onProperty)
+        for cardinality in _CARDINALITIES
+        for restriction in owl_graph.subjects(cardinality)
+    }
+    assert not transitive & restricted

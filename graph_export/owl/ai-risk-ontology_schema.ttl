@@ -25516,7 +25516,8 @@ skos:closeMatch a owl:ObjectProperty,
     skos:inScheme nexus:common .
 
 skos:exactMatch a owl:ObjectProperty,
-        owl:SymmetricProperty ;
+        owl:SymmetricProperty,
+        owl:TransitiveProperty ;
     rdfs:label "exact_mappings" ;
     rdfs:range linkml:Any ;
     skos:definition "The property is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications" ;

@@ -549,6 +549,7 @@ slots:
   exact_mappings:
     slot_uri: skos:exactMatch
     symmetric: true
+    transitive: true
     description: >-
       The property is used to link two concepts, indicating a high degree of confidence that the concepts can be used
       interchangeably across a wide range of information retrieval applications
