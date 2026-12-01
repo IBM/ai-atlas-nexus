@@ -539,6 +539,7 @@ slots:
     range: Taxonomy
   close_mappings:
     slot_uri: skos:closeMatch
+    symmetric: true
     description:
       The property is used to link two concepts that are sufficiently similar that they can be used interchangeably in
       some information retrieval applications.
@@ -547,6 +548,8 @@ slots:
     inlined: false
   exact_mappings:
     slot_uri: skos:exactMatch
+    symmetric: true
+    transitive: true
     description: >-
       The property is used to link two concepts, indicating a high degree of confidence that the concepts can be used
       interchangeably across a wide range of information retrieval applications
@@ -555,6 +558,7 @@ slots:
     inlined: false
   broad_mappings:
     slot_uri: skos:broadMatch
+    inverse: narrow_mappings
     description: >-
       The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked
       to, is a broader concept than the originating concept.
@@ -571,6 +575,7 @@ slots:
     inlined: false
   related_mappings:
     slot_uri: skos:relatedMatch
+    symmetric: true
     description: The property skos:relatedMatch is used to state an associative mapping link between two concepts.
     range: Any
     multivalued: true

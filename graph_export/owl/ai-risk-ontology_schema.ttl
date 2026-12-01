@@ -22,12 +22,6 @@
 nexus:Container a owl:Class ;
     rdfs:label "Container" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:aimodelfamilies ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:datasets ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:Vocabulary ;
             owl:onProperty nexus:vocabularies ],
         [ a owl:Restriction ;
@@ -40,23 +34,11 @@ nexus:Container a owl:Class ;
             owl:allValuesFrom nexus:StakeholderGroup ;
             owl:onProperty nexus:stakeholdergroups ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:thirdpartyevaluationengagements ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:License ;
             owl:onProperty nexus:licenses ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:benchmarkmetadatacards ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:stakeholders ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:benchmarkmetadatacard ;
             owl:onProperty nexus:benchmarkmetadatacards ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:modalities ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:Action ;
             owl:onProperty nexus:actions ],
@@ -64,44 +46,17 @@ nexus:Container a owl:Class ;
             owl:allValuesFrom dpv:Obligation ;
             owl:onProperty nexus:obligations ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:permissions ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:vocabularies ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:llmintrinsics ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:documents ],
-        [ a owl:Restriction ;
             owl:allValuesFrom skos:Collection ;
             owl:onProperty nexus:groups ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:riskincidents ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:Adapter ;
             owl:onProperty nexus:adapters ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:stakeholdergroups ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv_risk:Incident ;
             owl:onProperty nexus:riskincidents ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:actions ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:prohibitions ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:Modality ;
             owl:onProperty nexus:modalities ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:licenses ],
         [ a owl:Restriction ;
             owl:allValuesFrom <http://schema.org/Dataset> ;
             owl:onProperty nexus:datasets ],
@@ -112,12 +67,6 @@ nexus:Container a owl:Class ;
             owl:allValuesFrom nexus:ThirdPartyEvaluationEngagement ;
             owl:onProperty nexus:thirdpartyevaluationengagements ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:aievalresults ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:controls ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dqv:Metric ;
             owl:onProperty nexus:evaluations ],
         [ a owl:Restriction ;
@@ -127,41 +76,17 @@ nexus:Container a owl:Class ;
             owl:allValuesFrom dpv:Prohibition ;
             owl:onProperty nexus:prohibitions ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:aitasks ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:Entry ;
             owl:onProperty nexus:entries ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:taxonomies ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Stakeholder ;
             owl:onProperty nexus:stakeholders ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:rules ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:evaluations ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:entries ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty nexus:documents ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:organizations ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Permission ;
             owl:onProperty nexus:permissions ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:obligations ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:policies ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:Control ;
             owl:onProperty nexus:controls ],
@@ -169,23 +94,11 @@ nexus:Container a owl:Class ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:taxonomies ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:aimodels ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:LLMIntrinsic ;
             owl:onProperty nexus:llmintrinsics ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:groups ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:LargeLanguageModel ;
             owl:onProperty nexus:aimodels ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:adapters ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:concepts ],
         [ a owl:Restriction ;
             owl:allValuesFrom dpv:Policy ;
             owl:onProperty nexus:policies ],
@@ -297,9 +210,6 @@ pso:under-review a skos:Concept ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:value ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:evidence ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:value ],
@@ -489,13 +399,7 @@ nexus:SlotCondition a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:equals_string ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:equals_string ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:slot_name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:slot_name ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
@@ -25595,6 +25499,7 @@ adms_status:Deprecated a skos:Concept ;
 skos:broadMatch a owl:ObjectProperty ;
     rdfs:label "broad_mappings" ;
     rdfs:range linkml:Any ;
+    owl:inverseOf skos:narrowMatch ;
     skos:definition "The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked to, is a broader concept than the originating concept." ;
     skos:inScheme nexus:common .
 
@@ -25603,22 +25508,19 @@ skos:broader a owl:ObjectProperty ;
     skos:definition "Related concepts that are broader in scope or hierarchy." ;
     skos:inScheme nexus:common .
 
-skos:closeMatch a owl:ObjectProperty ;
+skos:closeMatch a owl:ObjectProperty,
+        owl:SymmetricProperty ;
     rdfs:label "close_mappings" ;
     rdfs:range linkml:Any ;
     skos:definition "The property is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications." ;
     skos:inScheme nexus:common .
 
-skos:exactMatch a owl:ObjectProperty ;
+skos:exactMatch a owl:ObjectProperty,
+        owl:SymmetricProperty,
+        owl:TransitiveProperty ;
     rdfs:label "exact_mappings" ;
     rdfs:range linkml:Any ;
     skos:definition "The property is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications" ;
-    skos:inScheme nexus:common .
-
-skos:narrowMatch a owl:ObjectProperty ;
-    rdfs:label "narrow_mappings" ;
-    rdfs:range linkml:Any ;
-    skos:definition "The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked to, is a narrower concept than the originating concept." ;
     skos:inScheme nexus:common .
 
 skos:narrower a owl:ObjectProperty ;
@@ -25631,7 +25533,8 @@ skos:note a owl:DatatypeProperty ;
     skos:definition "Free-text editorial notes, source breadcrumbs, or build-time provenance that do not belong in the user-facing description. Opaque to consumers." ;
     skos:inScheme nexus:common .
 
-skos:relatedMatch a owl:ObjectProperty ;
+skos:relatedMatch a owl:ObjectProperty,
+        owl:SymmetricProperty ;
     rdfs:label "related_mappings" ;
     rdfs:range linkml:Any ;
     skos:definition "The property skos:relatedMatch is used to state an associative mapping link between two concepts." ;
@@ -25651,9 +25554,6 @@ nexus:AiAgent a owl:Class ;
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isProvidedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isProvidedBy ],
         airo:AISystem ;
     skos:definition "An artificial intelligence (AI) agent refers to a system or program that is capable of autonomously performing tasks on behalf of a user or another system by designing its workflow and utilizing available tools." ;
     skos:inScheme nexus:ai_system .
@@ -25661,9 +25561,6 @@ nexus:AiAgent a owl:Class ;
 nexus:AnonymousClassExpression a owl:Class ;
     rdfs:label "AnonymousClassExpression" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:slot_conditions ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:SlotCondition ;
             owl:onProperty nexus:slot_conditions ] ;
     skos:inScheme nexus:common .
@@ -25672,9 +25569,6 @@ nexus:Questionnaire a owl:Class ;
     rdfs:label "Questionnaire" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom nexus:Question ;
-            owl:onProperty nexus:isComposedOf ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:isComposedOf ],
         dqv:Metric ;
     skos:definition "A questionnaire groups questions" ;
@@ -26194,6 +26088,12 @@ dcterms:conformsTo a owl:ObjectProperty ;
     skos:definition "An optional URL associated with this instance." ;
     skos:inScheme nexus:common .
 
+skos:narrowMatch a owl:ObjectProperty ;
+    rdfs:label "narrow_mappings" ;
+    rdfs:range linkml:Any ;
+    skos:definition "The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked to, is a narrower concept than the originating concept." ;
+    skos:inScheme nexus:common .
+
 adms:status a owl:ObjectProperty ;
     rdfs:label "hasLifecycleStatus" ;
     rdfs:range nexus:LifecycleStatus ;
@@ -26224,19 +26124,10 @@ nexus:AiEvaluationStandardTaxonomy a owl:Class ;
             owl:allValuesFrom airo:License ;
             owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/version> ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
@@ -26255,9 +26146,6 @@ nexus:AiOffice a owl:Class ;
 nexus:AiTaskTaxonomy a owl:Class ;
     rdfs:label "AiTaskTaxonomy" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/version> ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:License ;
             owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
@@ -26267,13 +26155,7 @@ nexus:AiTaskTaxonomy a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
@@ -26294,12 +26176,6 @@ nexus:AttributeConditionRule a owl:Class ;
             owl:allValuesFrom nexus:AnonymousClassExpression ;
             owl:onProperty nexus:postconditions ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:preconditions ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:postconditions ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:AnonymousClassExpression ;
             owl:onProperty nexus:preconditions ],
         dpv:Rule ;
@@ -26317,12 +26193,6 @@ nexus:EvaluationStandardConformance a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty dcterms:conformsTo ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasConditionAssessment ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:satisfiesAllRequirements ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:ManagementStandard ;
             owl:onProperty dcterms:conformsTo ],
         [ a owl:Restriction ;
@@ -26339,18 +26209,12 @@ nexus:EvaluationStandardConformance a owl:Class ;
 nexus:LLMQuestionPolicy a owl:Class ;
     rdfs:label "LLMQuestionPolicy" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dpv:hasRule ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasException ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty nexus:hasRelatedRisk ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasShortReplyType ],
         [ a owl:Restriction ;
@@ -26360,20 +26224,11 @@ nexus:LLMQuestionPolicy a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasShortReplyType ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasException ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasReasonDenial ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Rule ;
             owl:onProperty dpv:hasRule ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasException ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasShortReplyType ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasReasonDenial ],
@@ -26402,13 +26257,7 @@ nexus:RiskControlGroup a owl:Class ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:member ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:RiskControl ;
@@ -26421,22 +26270,13 @@ nexus:RiskControlGroup a owl:Class ;
 nexus:RiskControlGroupTaxonomy a owl:Class ;
     rdfs:label "RiskControlGroupTaxonomy" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
-            owl:onProperty <http://schema.org/version> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
@@ -26454,9 +26294,6 @@ nexus:RiskTaxonomy a owl:Class ;
             owl:allValuesFrom airo:License ;
             owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/version> ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
@@ -26465,12 +26302,6 @@ nexus:RiskTaxonomy a owl:Class ;
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty <http://schema.org/version> ],
@@ -26994,23 +26825,11 @@ nexus:AiModel a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:carbon_emitted ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:carbon_emitted ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:power_consumption_w ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:power_consumption_w ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:gpu_hours ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dqv:hasQualityMeasurement ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:architecture ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( xsd:integer [ a rdfs:Datatype ;
@@ -27020,12 +26839,6 @@ nexus:AiModel a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom dqv:QualityMeasurement ;
             owl:onProperty dqv:hasQualityMeasurement ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasRiskControl ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:gpu_hours ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( xsd:float [ a rdfs:Datatype ;
@@ -27068,9 +26881,6 @@ nexus:ConditionAssessment a owl:Class ;
             owl:allValuesFrom xsd:boolean ;
             owl:onProperty nexus:disclosureAnswer ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:appliesToEvaluation ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:evidence ],
         [ a owl:Restriction ;
@@ -27092,12 +26902,6 @@ nexus:ConditionAssessment a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:disclosureAnswer ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:evidence ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:disclosureAnswer ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://www.w3.org/ns/earl#outcome> ],
         [ a owl:Restriction ;
@@ -27108,9 +26912,6 @@ nexus:ConditionAssessment a owl:Class ;
             owl:onProperty <http://www.w3.org/ns/earl#outcome> ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:justification ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:justification ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
@@ -27162,16 +26963,10 @@ nexus:DataPreprocessing a owl:Class ;
 nexus:RiskGroup a owl:Class ;
     rdfs:label "RiskGroup" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:member ],
-        [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Risk ;
@@ -27373,18 +27168,6 @@ nexus:Action a owl:Class ;
             owl:allValuesFrom airo:Risk ;
             owl:onProperty nexus:hasRelatedRisk ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasAiActorTask ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasAiActorTask ],
         airo:RiskControl ;
@@ -27409,12 +27192,6 @@ nexus:AiTaskDomain a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:AiTaskGroup ;
             owl:onProperty skos:member ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:member ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
         skos:Collection ;
     skos:definition "A grouping of AI Tasks by domain." ;
     skos:exactMatch nexus:AiTaskDomain ;
@@ -27429,16 +27206,7 @@ nexus:AiTaskGroup a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/isPartOf> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:AiCapability ;
-            owl:onProperty skos:member ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/isPartOf> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty skos:member ],
         [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
@@ -27457,19 +27225,10 @@ nexus:CapabilityGroup a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:belongsToDomain ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:belongsToDomain ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:CapabilityDomain ;
             owl:onProperty nexus:belongsToDomain ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty <http://schema.org/isPartOf> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty <http://schema.org/isPartOf> ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
@@ -27483,9 +27242,6 @@ nexus:CapabilityGroup a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom ai:Capability ;
             owl:onProperty skos:member ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:member ],
         skos:Collection,
         nexus:CapabilityConcept ;
     skos:definition "A group of AI capabilities that are part of a capability taxonomy, organized under a domain" ;
@@ -27496,9 +27252,6 @@ nexus:LargeLanguageModelFamily a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
         <http://schema.org/Thing> ;
     skos:definition "A large language model family is a set of models that are provided by the same AI systems provider and are built around the same architecture, but differ e.g. in the number of parameters. Examples are Meta's Llama2 family or the IBM granite models." ;
     skos:inScheme nexus:ai_system .
@@ -27507,9 +27260,6 @@ nexus:StakeholderGroup a owl:Class ;
     rdfs:label "StakeholderGroup" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
@@ -27524,23 +27274,11 @@ nexus:ThirdPartyEvaluationEngagement a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/startDate> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasStandardConformance ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:date ;
             owl:onProperty <http://schema.org/endDate> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dqv:hasQualityMeasurement ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/startDate> ],
-        [ a owl:Restriction ;
             owl:allValuesFrom <http://schema.org/Organization> ;
             owl:onProperty nexus:hasSystemProvider ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:evaluatesAi ],
         [ a owl:Restriction ;
             owl:allValuesFrom <http://schema.org/Organization> ;
             owl:onProperty nexus:hasEvaluator ],
@@ -27551,32 +27289,17 @@ nexus:ThirdPartyEvaluationEngagement a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasSystemProvider ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:usesEvaluation ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:date ;
             owl:onProperty <http://schema.org/startDate> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasEvaluator ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dqv:Metric ;
             owl:onProperty nexus:usesEvaluation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasSystemProvider ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/endDate> ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/endDate> ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:EvaluationStandardConformance ;
             owl:onProperty nexus:hasStandardConformance ],
@@ -27611,18 +27334,6 @@ nexus:everyevalairesult a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:schema_version ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasResources ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataType ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasLanguages ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataFormat ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:modelinfo ;
             owl:onProperty nexus:hasModelInfo ],
         [ a owl:Restriction ;
@@ -27641,9 +27352,6 @@ nexus:everyevalairesult a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasDomains ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataSize ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasDataSource ],
         [ a owl:Restriction ;
@@ -27656,20 +27364,8 @@ nexus:everyevalairesult a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasMetrics ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasLimitations ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:evaluation_timestamp ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:retrieved_timestamp ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasDataType ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasMetrics ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasLanguages ],
@@ -27689,35 +27385,20 @@ nexus:everyevalairesult a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:retrieved_timestamp ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasSourceMetadata ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasResources ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasTasks ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasDataSize ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataSource ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasModelInfo ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:schema_version ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasMethods ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:sourcemetadata ;
             owl:onProperty nexus:hasSourceMetadata ],
@@ -27728,38 +27409,14 @@ nexus:everyevalairesult a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasDataSize ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasAudience ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:retrieved_timestamp ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasTasks ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasEvaluationResults ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasGoal ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:schema_version ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:dateTime ;
             owl:onProperty nexus:evaluation_timestamp ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:evaluation_id ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasMethods ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDomains ],
         dqv:QualityMeasurement ;
     skos:definition "An evaluation result from the Every Eval Ever dataset, capturing evaluation metadata and results from the EEE_datastore." ;
     skos:exactMatch nexus:EveryEvalAIResult ;
@@ -27778,12 +27435,6 @@ nexus:metricconfig a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:min_score ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:min_score ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:lower_is_better ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:score_type ],
         [ a owl:Restriction ;
@@ -27793,9 +27444,6 @@ nexus:metricconfig a owl:Class ;
             owl:allValuesFrom xsd:float ;
             owl:onProperty nexus:min_score ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:score_type ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:float ;
             owl:onProperty nexus:max_score ],
         [ a owl:Restriction ;
@@ -27803,9 +27451,6 @@ nexus:metricconfig a owl:Class ;
             owl:onProperty nexus:lower_is_better ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:max_score ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:max_score ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:boolean ;
@@ -27818,9 +27463,6 @@ nexus:metricconfig a owl:Class ;
 nexus:modelinfo a owl:Class ;
     rdfs:label "ModelInfo" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:model_id ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:model_name ],
         [ a owl:Restriction ;
@@ -27829,9 +27471,6 @@ nexus:modelinfo a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:model_id ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:model_name ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:model_id ],
@@ -27851,9 +27490,6 @@ nexus:requiredByTask a owl:ObjectProperty ;
 nexus:scoredetails a owl:Class ;
     rdfs:label "ScoreDetails" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:score ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:score ],
         [ a owl:Restriction ;
@@ -27873,9 +27509,6 @@ nexus:sourcedata a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:source_type ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hf_repo ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hf_split ],
         [ a owl:Restriction ;
@@ -27891,16 +27524,7 @@ nexus:sourcedata a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hf_repo ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:source_type ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
-            owl:onProperty nexus:hf_split ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:dataset_name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:hf_split ],
         <http://schema.org/Thing> ;
     skos:definition "Information about the data source used in evaluation" ;
@@ -27910,18 +27534,6 @@ nexus:sourcedata a owl:Class ;
 nexus:sourcemetadata a owl:Class ;
     rdfs:label "SourceMetadata" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:source_organization_url ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:source_name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:source_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:evaluator_relationship ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:source_organization_url ],
         [ a owl:Restriction ;
@@ -27932,9 +27544,6 @@ nexus:sourcemetadata a owl:Class ;
             owl:onProperty nexus:source_name ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:source_organization_name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:source_organization_name ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
@@ -27970,41 +27579,20 @@ airo:AILifecyclePhase a owl:Class ;
 airo:AISystem a owl:Class ;
     rdfs:label "AiSystem" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:isAppliedWithinDomain ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isComposedOf ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:isDeployedBy ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:AIUser ;
             owl:onProperty airo:hasAiUser ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasPurpose ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:isUsedWithinLocality ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:AiSystemType ;
             owl:onProperty nexus:hasEuAiSystemType ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasEuRiskCategory ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasEuRiskCategory ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasEuAiSystemType ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty tech:hasCapability ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Risk ;
             owl:onProperty nexus:hasRelatedRisk ],
@@ -28012,13 +27600,7 @@ airo:AISystem a owl:Class ;
             owl:allValuesFrom airo:AIDeveloper ;
             owl:onProperty airo:isDevelopedBy ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:isDevelopedBy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:AIDeployer ;
-            owl:onProperty airo:isDeployedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty airo:isDeployedBy ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:AISubject ;
@@ -28033,12 +27615,6 @@ airo:AISystem a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:isDevelopedBy ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasAISubject ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasAiUser ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:Domain ;
             owl:onProperty airo:isAppliedWithinDomain ],
         [ a owl:Restriction ;
@@ -28047,12 +27623,6 @@ airo:AISystem a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:EuAiRiskCategory ;
             owl:onProperty nexus:hasEuRiskCategory ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasStakeholder ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasEuAiSystemType ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:BaseAi ;
             owl:onProperty nexus:isComposedOf ],
@@ -28094,9 +27664,6 @@ dpv:Likelihood a owl:Class ;
 dpv:ManagementStandard a owl:Class ;
     rdfs:label "EvaluationStandard" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dpv:isPartOf ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Principle ;
             owl:onProperty dpv:isPartOf ],
         nexus:Entry ;
@@ -28129,14 +27696,8 @@ dpv:Policy a owl:Class ;
             owl:allValuesFrom airo:LocalityOfUse ;
             owl:onProperty nexus:isApplicableinLocality ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isApplicableinLocality ],
         <http://schema.org/Thing>,
         nexus:LLMQuestionPolicy ;
     skos:definition "A guidance document outlining any of: procedures, plans, principles, decisions, intent, or protocols." ;
@@ -28178,9 +27739,6 @@ nexus:CapabilityDomain a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom nexus:CapabilityGroup ;
             owl:onProperty nexus:hasPart ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasPart ],
         skos:Collection,
         nexus:CapabilityConcept ;
     skos:definition "A high-level domain of AI capabilities (e.g., Language, Reasoning, Knowledge)" ;
@@ -28193,16 +27751,7 @@ nexus:Control a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasExternalReference ],
-        [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isApplicableinLocality ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:LocalityOfUse ;
@@ -28219,29 +27768,14 @@ nexus:Control a owl:Class ;
 nexus:LLMIntrinsic a owl:Class ;
     rdfs:label "LLMIntrinsic" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty tech:hasCapability ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:Vocabulary ;
             owl:onProperty nexus:isDefinedByVocabulary ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedTerm ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasAdapter ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ owl:intersectionOf ( [ owl:unionOf ( airo:RiskConcept nexus:Term ) ] nexus:Term ) ] ;
             owl:onProperty nexus:hasRelatedTerm ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByVocabulary ],
         [ a owl:Restriction ;
             owl:allValuesFrom ai:Capability ;
             owl:onProperty nexus:implementsCapability ],
@@ -28252,14 +27786,8 @@ nexus:LLMIntrinsic a owl:Class ;
             owl:allValuesFrom airo:RiskConcept ;
             owl:onProperty nexus:hasRelatedRisk ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:implementsCapability ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByVocabulary ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
             owl:allValuesFrom ai:Capability ;
             owl:onProperty tech:hasCapability ],
@@ -28272,18 +27800,6 @@ nexus:LLMIntrinsic a owl:Class ;
 nexus:LargeLanguageModel a owl:Class ;
     rdfs:label "LargeLanguageModel" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:fine_tuning ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:contextWindowSize ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasOutputModality ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasTrainingData ],
-        [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( xsd:integer [ a rdfs:Datatype ;
                                 owl:onDatatype xsd:integer ;
@@ -28299,26 +27815,8 @@ nexus:LargeLanguageModel a owl:Class ;
             owl:allValuesFrom airo:Modality ;
             owl:onProperty nexus:hasOutputModality ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasInputModality ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:requiresCapability ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:supported_languages ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:numParameters ],
-        [ a owl:Restriction ;
             owl:allValuesFrom <http://schema.org/Dataset> ;
             owl:onProperty airo:hasTrainingData ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:numTrainingTokens ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/isPartOf> ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:contextWindowSize ],
@@ -28408,9 +27906,6 @@ dpv:Principle a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
         nexus:Entry ;
     skos:definition "A representation of values or norms that must be taken into consideration when conducting activities." ;
     skos:exactMatch nexus:Principle ;
@@ -28425,32 +27920,11 @@ nexus:Adapter a owl:Class ;
             owl:allValuesFrom airo:Risk ;
             owl:onProperty nexus:hasRelatedRisk ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasAdapterType ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:adaptsModel ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty tech:hasCapability ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:AdapterType ;
             owl:onProperty nexus:hasAdapterType ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByVocabulary ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:License ;
             owl:onProperty airo:hasLicense ],
@@ -28470,14 +27944,8 @@ nexus:Adapter a owl:Class ;
             owl:allValuesFrom nexus:Vocabulary ;
             owl:onProperty nexus:isDefinedByVocabulary ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:implementsCapability ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:LargeLanguageModel ;
             owl:onProperty nexus:adaptsModel ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:requiresCapability ],
         nexus:Entry,
         nexus:LargeLanguageModel ;
     skos:definition "Adapter-based methods add extra trainable parameters after the attention and fully-connected layers of a frozen pretrained model to reduce memory-usage and speed up training. The adapters are typically small but demonstrate comparable performance to a fully finetuned model and enable training larger models with fewer resources. (https://huggingface.co/docs/peft/en/conceptual_guides/adapter)" ;
@@ -28529,9 +27997,6 @@ tech:hasCapability a owl:ObjectProperty ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:License ;
             owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
@@ -28540,12 +28005,6 @@ tech:hasCapability a owl:ObjectProperty ;
         [ a owl:Restriction ;
             owl:allValuesFrom <http://schema.org/Organization> ;
             owl:onProperty <http://schema.org/provider> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/provider> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
@@ -28584,26 +28043,17 @@ nexus:Requirement a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasRequirementType ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasFrequency ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Rule ;
             owl:onProperty dpv:hasRule ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasKeywords ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dpv:isPartOf ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:AIUC1Frequency ;
             owl:onProperty nexus:hasFrequency ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasApplication ],
         [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
@@ -28617,23 +28067,8 @@ nexus:Requirement a owl:Class ;
             owl:allValuesFrom airo:AiCapability ;
             owl:onProperty nexus:isApplicableToCapability ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasKeywords ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isApplicableToCapability ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRequirementType ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Principle ;
             owl:onProperty dpv:isPartOf ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dpv:hasRule ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:AIUC1RequirementType ;
             owl:onProperty nexus:hasRequirementType ],
@@ -28644,9 +28079,6 @@ nexus:Requirement a owl:Class ;
 nexus:evaluationresultrecord a owl:Class ;
     rdfs:label "EvaluationResultRecord" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasSourceData ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:evaluation_name ],
         [ a owl:Restriction ;
@@ -28656,26 +28088,17 @@ nexus:evaluationresultrecord a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasMetricConfig ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:evaluation_name ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasSourceData ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:evaluation_name ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasMetricConfig ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasScoreDetails ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:sourcedata ;
             owl:onProperty nexus:hasSourceData ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasScoreDetails ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:scoredetails ;
             owl:onProperty nexus:hasScoreDetails ],
@@ -28709,9 +28132,6 @@ dpv_risk:Incident a owl:Class ;
             owl:allValuesFrom dpv:Consequence ;
             owl:onProperty nexus:hasConsequence ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasLikelihood ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:IncidentStatus ;
             owl:onProperty nexus:hasStatus ],
         [ a owl:Restriction ;
@@ -28736,12 +28156,6 @@ dpv_risk:Incident a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:author ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasConsequence ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasVariant ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasImpactOn ],
         [ a owl:Restriction ;
@@ -28751,14 +28165,8 @@ dpv_risk:Incident a owl:Class ;
             owl:allValuesFrom dpv:Impact ;
             owl:onProperty nexus:hasImpact ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:source_uri ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Likelihood ;
             owl:onProperty nexus:hasLikelihood ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasStatus ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasLikelihood ],
@@ -28772,26 +28180,8 @@ dpv_risk:Incident a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:source_uri ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasImpactOn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasImpact ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Impact ;
             owl:onProperty nexus:hasImpactOn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:author ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasSeverity ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:refersToRisk ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:author ],
@@ -28807,9 +28197,6 @@ dqv:QualityMeasurement a owl:Class ;
             owl:allValuesFrom dqv:Metric ;
             owl:onProperty dqv:isMeasurementOf ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dqv:isMeasurementOf ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty dqv:isMeasurementOf ],
         <http://schema.org/Statement>,
@@ -28821,17 +28208,8 @@ dqv:QualityMeasurement a owl:Class ;
 nexus:BaseAi a owl:Class ;
     rdfs:label "BaseAi" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:isProvidedBy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom <http://schema.org/Organization> ;
             owl:onProperty nexus:isProducedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:hasLicense ],
@@ -28841,9 +28219,6 @@ nexus:BaseAi a owl:Class ;
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:isProvidedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isProducedBy ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
@@ -28857,14 +28232,8 @@ nexus:BaseAi a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasModelCard ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:performsTask ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:AiCapability ;
             owl:onProperty nexus:performsTask ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasModelCard ],
         <http://schema.org/Thing>,
         nexus:AiModel ;
     skos:definition "Any type of AI, be it a LLM, RL agent, SVM, etc." ;
@@ -28873,14 +28242,8 @@ nexus:BaseAi a owl:Class ;
 nexus:benchmarkmetadatacard a owl:Class ;
     rdfs:label "BenchmarkMetadataCard" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasMetrics ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasMethods ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasLanguages ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasBaselineResults ],
@@ -28903,35 +28266,14 @@ nexus:benchmarkmetadatacard a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasGoal ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataSize ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataSource ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasCalculation ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasInterpretation ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasInterpretation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasSimilarBenchmarks ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasAnnotation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasLimitations ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasOutOfScopeUses ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasConsiderationComplianceWithRegulations ],
@@ -28945,23 +28287,11 @@ nexus:benchmarkmetadatacard a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasDomains ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasConsiderationComplianceWithRegulations ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasResources ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasTasks ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasOutOfScopeUses ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:overview ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDemographicAnalysis ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasResources ],
@@ -28978,12 +28308,6 @@ nexus:benchmarkmetadatacard a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasValidation ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasValidation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasConsiderationConsentProcedures ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasDataSize ],
         [ a owl:Restriction ;
@@ -28999,50 +28323,14 @@ nexus:benchmarkmetadatacard a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasLanguages ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasAudience ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataFormat ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasConsiderationConsentProcedures ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasGoal ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDomains ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataType ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasMethods ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasAudience ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasCalculation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasBaselineResults ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:name ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasGoal ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasConsiderationPrivacyAndAnonymity ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:RiskConcept ;
             owl:onProperty nexus:hasRelatedRisk ],
@@ -29050,20 +28338,11 @@ nexus:benchmarkmetadatacard a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasDemographicAnalysis ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:describesAiEval ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasAnnotation ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasDataSource ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasTasks ],
         [ a owl:Restriction ;
             owl:allValuesFrom dqv:Metric ;
             owl:onProperty nexus:describesAiEval ],
@@ -29093,12 +28372,6 @@ nexus:Vocabulary a owl:Class ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/version> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
@@ -29110,9 +28383,6 @@ nexus:Vocabulary a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom airo:License ;
             owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
         <http://schema.org/Thing> ;
     skos:definition "A collection of terms, with their definitions and relationships." ;
     skos:exactMatch skos:ConceptScheme,
@@ -29122,12 +28392,6 @@ nexus:Vocabulary a owl:Class ;
 airo:Risk a owl:Class ;
     rdfs:label "Risk" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:concern ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:risk_type ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:concern ],
         [ a owl:Restriction ;
@@ -29149,26 +28413,14 @@ airo:Risk a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:phase ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:detectsRiskConcept ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:phase ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:RiskConcept ;
             owl:onProperty nexus:detectsRiskConcept ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:RiskGroup ;
             owl:onProperty <http://schema.org/isPartOf> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:risk_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedAction ],
         [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
@@ -29179,17 +28431,8 @@ airo:Risk a owl:Class ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:descriptor ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:descriptor ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/isPartOf> ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:risk_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:tag ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/isPartOf> ],
@@ -29209,12 +28452,6 @@ airo:Stakeholder a owl:Class ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:StakeholderGroup ;
-            owl:onProperty <http://schema.org/isPartOf> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty <http://schema.org/isPartOf> ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
@@ -29248,9 +28485,6 @@ airo:AiCapability a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom ai:Capability ;
             owl:onProperty nexus:requiresCapability ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:requiresCapability ],
         nexus:Entry ;
     skos:definition "A task, such as summarization and classification, performed by an AI." ;
     skos:exactMatch nexus:AiTask ;
@@ -29281,12 +28515,6 @@ skos:Collection a owl:Class ;
             owl:onProperty airo:hasDocumentation ],
         [ owl:unionOf ( nexus:AiTaskDomain nexus:AiTaskGroup nexus:CapabilityDomain nexus:CapabilityGroup nexus:RiskControlGroup nexus:RiskGroup nexus:StakeholderGroup ) ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:member ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:broader ],
-        [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty nexus:belongsToDomain ],
         [ a owl:Restriction ;
@@ -29296,23 +28524,11 @@ skos:Collection a owl:Class ;
             owl:allValuesFrom skos:Collection ;
             owl:onProperty skos:broader ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty skos:member ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:narrower ],
-        [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:belongsToDomain ],
         <http://schema.org/Thing> ;
     skos:definition "Labelled groups of concepts." ;
     skos:exactMatch nexus:Group ;
@@ -29321,14 +28537,8 @@ skos:Collection a owl:Class ;
 nexus:Term a owl:Class ;
     rdfs:label "Term" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty nexus:hasRelatedRisk ],
@@ -29339,19 +28549,10 @@ nexus:Term a owl:Class ;
             owl:allValuesFrom nexus:Term ;
             owl:onProperty nexus:hasParentDefinition ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasParentDefinition ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:Term ;
             owl:onProperty nexus:hasSubDefinition ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasSubDefinition ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty nexus:isDefinedByVocabulary ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:isDefinedByVocabulary ],
         nexus:Entry ;
     skos:definition "A term and its definitions." ;
@@ -29360,9 +28561,6 @@ nexus:Term a owl:Class ;
 airo:RiskControl a owl:Class ;
     rdfs:label "RiskControl" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:detectsRiskConcept ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:RiskConcept ;
             owl:onProperty nexus:mitigatesRiskConcept ],
         [ a owl:Restriction ;
@@ -29371,12 +28569,6 @@ airo:RiskControl a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom airo:RiskConcept ;
             owl:onProperty nexus:detectsRiskConcept ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:mitigatesRiskConcept ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
@@ -29392,20 +28584,11 @@ ai:Capability a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isPartOf ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:implementedByAdapter ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:requiredByTask ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:CapabilityGroup ;
             owl:onProperty nexus:isPartOf ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:AiCapability ;
             owl:onProperty nexus:requiredByTask ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isPartOf ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:Adapter ;
             owl:onProperty nexus:implementedByAdapter ],
@@ -29426,23 +28609,8 @@ nexus:ControlActivity a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:hasTypicalEvidence ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isApplicableToCapability ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasTypicalEvidence ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRequirement ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:hasTypicalEvidence ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasControlApplication ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasTypicalLocation ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:AIUC1RequirementType ;
             owl:onProperty nexus:hasRequirementType ],
@@ -29451,12 +28619,6 @@ nexus:ControlActivity a owl:Class ;
             owl:onProperty nexus:hasRequirementType ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:AIUC1EvidenceCategory ;
-            owl:onProperty nexus:hasEvidenceCategory ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRequirementType ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:hasEvidenceCategory ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
@@ -29483,9 +28645,6 @@ nexus:ControlActivity a owl:Class ;
             owl:allValuesFrom airo:License ;
             owl:onProperty nexus:grants_license ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:grants_license ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:grants_license ],
         <http://schema.org/Thing> ;
@@ -29496,16 +28655,7 @@ nexus:ControlActivity a owl:Class ;
 dpv:Rule a owl:Class ;
     rdfs:label "Rule" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Rule ;
-            owl:onProperty dpv:hasRule ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty dpv:hasRule ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
@@ -29531,26 +28681,11 @@ dqv:Metric a owl:Class ;
             owl:allValuesFrom dqv:Metric ;
             owl:onProperty nexus:isComposedOf ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasImplementation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasDataset ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:bestValue ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Risk ;
             owl:onProperty nexus:hasRelatedRisk ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasRelatedRisk ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
             owl:allValuesFrom <http://schema.org/Dataset> ;
             owl:onProperty nexus:hasDataset ],
@@ -29558,16 +28693,7 @@ dqv:Metric a owl:Class ;
             owl:allValuesFrom xsd:anyURI ;
             owl:onProperty nexus:hasUnitxtCard ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasBenchmarkMetadata ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasUnitxtCard ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
-            owl:onProperty nexus:bestValue ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:bestValue ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
@@ -29576,17 +28702,11 @@ dqv:Metric a owl:Class ;
             owl:allValuesFrom nexus:benchmarkmetadatacard ;
             owl:onProperty nexus:hasBenchmarkMetadata ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isComposedOf ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:License ;
             owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasTasks ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:hasLicense ],
@@ -29608,9 +28728,6 @@ airo:License a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/version> ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty <http://schema.org/version> ],
         <http://schema.org/Thing> ;
@@ -29630,20 +28747,11 @@ nexus:Entry a owl:Class ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty nexus:requiredByTask ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByVocabulary ],
-        [ a owl:Restriction ;
             owl:allValuesFrom dpv:Rule ;
             owl:onProperty dpv:hasRule ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:Vocabulary ;
             owl:onProperty nexus:isDefinedByVocabulary ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dpv:hasRule ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
@@ -29658,29 +28766,11 @@ nexus:Entry a owl:Class ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ owl:unionOf ( nexus:Adapter airo:AISystem airo:AiCapability ai:Capability dpv:Certification airo:Domain dpv:ManagementStandard nexus:LLMIntrinsic airo:LocalityOfUse dpv:Principle airo:Purpose airo:Risk nexus:Term ) ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:requiredByTask ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:hasExternalReference ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/isPartOf> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:implementedByAdapter ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty nexus:implementedByAdapter ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:requiresCapability ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByVocabulary ],
@@ -29705,15 +28795,6 @@ airo:RiskConcept a owl:Class ;
             owl:allValuesFrom airo:LocalityOfUse ;
             owl:onProperty airo:isUsedWithinLocality ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:isUsedWithinLocality ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDetectedBy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isMitigatedBy ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:RiskControl ;
             owl:onProperty nexus:isMitigatedBy ],
         [ a owl:Restriction ;
@@ -29727,18 +28808,9 @@ airo:RiskConcept a owl:Class ;
 skos:ConceptScheme a owl:Class ;
     rdfs:label "Taxonomy" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/version> ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty <http://schema.org/version> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
         [ owl:unionOf ( nexus:AiEvaluationStandardTaxonomy nexus:AiTaskTaxonomy nexus:CapabilityTaxonomy nexus:RiskControlGroupTaxonomy nexus:RiskTaxonomy ) ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
@@ -29765,20 +28837,8 @@ airo:Documentation a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty airo:hasLicense ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty dpv:hasJurisdiction ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:author ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:author ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasLicense ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isCategorizedAs ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:author ],
@@ -29811,12 +28871,6 @@ airo:hasLicense a owl:ObjectProperty ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:closeMatch ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isCategorizedAs ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/dateModified> ],
         [ a owl:Restriction ;
@@ -29824,12 +28878,6 @@ airo:hasLicense a owl:ObjectProperty ;
             owl:onProperty skos:broadMatch ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty <http://schema.org/dateCreated> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/url> ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty <http://schema.org/dateCreated> ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
@@ -29840,15 +28888,6 @@ airo:hasLicense a owl:ObjectProperty ;
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty nexus:isCategorizedAs ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:narrowMatch ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:note ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/url> ],
@@ -29871,30 +28910,15 @@ airo:hasLicense a owl:ObjectProperty ;
             owl:allValuesFrom xsd:date ;
             owl:onProperty <http://schema.org/dateCreated> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty adms:status ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:date ;
             owl:onProperty <http://schema.org/dateModified> ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty <http://schema.org/version> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:relatedMatch ],
-        [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty skos:exactMatch ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/version> ],
         [ owl:unionOf ( airo:AIComponent dqv:Metric dqv:QualityMeasurement airo:AILifecyclePhase nexus:BaseAi nexus:benchmarkmetadatacard skos:Concept dpv:Consequence nexus:Control <http://schema.org/Dataset> airo:Documentation nexus:Entry nexus:evaluationresultrecord skos:Collection dpv:Impact dpv:IncidentStatus airo:Input nexus:LargeLanguageModelFamily airo:License dpv:Likelihood nexus:metricconfig airo:Modality nexus:modelinfo <http://schema.org/Organization> dpv:Policy dpv_risk:Incident dpv:Rule nexus:scoredetails dpv:Severity nexus:sourcedata nexus:sourcemetadata airo:Stakeholder skos:ConceptScheme nexus:ThirdPartyEvaluationEngagement nexus:Vocabulary ) ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:broadMatch ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/name> ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/name> ],
@@ -29914,23 +28938,14 @@ airo:hasLicense a owl:ObjectProperty ;
             owl:maxCardinality 1 ;
             owl:onProperty adms:status ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/description> ],
-        [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty skos:closeMatch ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
             owl:onProperty <http://schema.org/url> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty <http://schema.org/dateModified> ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
-            owl:onProperty skos:note ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty skos:exactMatch ] ;
+            owl:onProperty skos:note ] ;
     skos:definition "A generic grouping for any identifiable entity." ;
     skos:exactMatch nexus:Entity ;
     skos:inScheme nexus:common .
@@ -34982,16 +33997,7 @@ skos:Concept a owl:Class ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
             owl:allValuesFrom [ owl:unionOf ( dpv:Country dpv:SupraNationalUnion dpv:Region ) ] ;
-            owl:onProperty dpv:hasJurisdiction ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty dpv:hasJurisdiction ],
         [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
