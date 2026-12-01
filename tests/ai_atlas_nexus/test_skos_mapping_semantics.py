@@ -1,5 +1,5 @@
-"""The mapping slots declare what the SKOS Reference says of their properties (S43, S44),
-and the committed OWL export carries it."""
+"""The SKOS mapping slots are symmetric or inverse, as the SKOS Reference states (S43, S44),
+and the committed OWL export says so."""
 
 # Standard
 from pathlib import Path
@@ -25,6 +25,11 @@ _SYMMETRIC = {
 
 
 @pytest.fixture(scope="module")
+def schema():
+    return SchemaView(str(_SCHEMA))
+
+
+@pytest.fixture(scope="module")
 def owl_graph():
     graph = rdflib.Graph()
     graph.parse(_OWL_TTL, format="ttl")
@@ -32,11 +37,11 @@ def owl_graph():
 
 
 @pytest.mark.parametrize("slot_name", sorted(_SYMMETRIC))
-def test_mapping_slot_is_symmetric(slot_name, owl_graph):
-    assert SchemaView(str(_SCHEMA)).get_slot(slot_name).symmetric
+def test_mapping_slot_is_symmetric(slot_name, schema, owl_graph):
+    assert schema.get_slot(slot_name).symmetric
     assert (_SYMMETRIC[slot_name], rdflib.RDF.type, rdflib.OWL.SymmetricProperty) in owl_graph
 
 
-def test_broad_mappings_is_the_inverse_of_narrow_mappings(owl_graph):
-    assert SchemaView(str(_SCHEMA)).get_slot("broad_mappings").inverse == "narrow_mappings"
+def test_broad_mappings_is_the_inverse_of_narrow_mappings(schema, owl_graph):
+    assert schema.get_slot("broad_mappings").inverse == "narrow_mappings"
     assert (_SKOS.broadMatch, rdflib.OWL.inverseOf, _SKOS.narrowMatch) in owl_graph
