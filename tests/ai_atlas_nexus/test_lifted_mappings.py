@@ -49,11 +49,12 @@ def test_lifted_file_states_every_row_and_its_inverse(lifter, tsv):
         .itertuples(index=False)
     ):
         subject, obj = subject.split(":")[-1], obj.split(":")[-1]
-        slot = lifter.find_slot_by_curie(predicate)
-        if slot and (subject, slot[1], obj) not in stated:
-            missing.append(f"{subject} {slot[1]} {obj}")
+        expected = [(subject, predicate, obj)]
         inverse = lifter.INVERSE_PREDICATES.get(predicate)
-        inverse_slot = lifter.find_slot_by_curie(inverse) if inverse else None
-        if inverse_slot and (obj, inverse_slot[1], subject) not in stated:
-            missing.append(f"{obj} {inverse_slot[1]} {subject}")
+        if inverse:
+            expected.append((obj, inverse, subject))
+        for s, p, o in expected:
+            slot = lifter.find_slot_by_curie(p)
+            if not slot or (s, slot[1], o) not in stated:
+                missing.append(f"{s} {p} {o}")
     assert not missing, f"{len(missing)} statements missing, such as {missing[:3]}"

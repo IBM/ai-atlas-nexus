@@ -123,16 +123,17 @@ def find_slot_by_curie(curie):
             return (slot, slot_name)
 
 
-def set_slot(instance, slot_name, values):
+def set_slot(instance, predicate, values):
     """
-    Set a slot on an instance, and raise when its class has no such slot,
-    because the YAML dumper writes only the slots of the class.
+    Set the slot whose URI is the predicate, and raise when the instance's class
+    has no such slot, because the YAML dumper writes only the slots of the class.
     """
-    if slot_name not in type(instance).model_fields:
+    found = find_slot_by_curie(predicate)
+    if not found or found[1] not in type(instance).model_fields:
         raise ValueError(
-            f"{type(instance).__name__} {instance.id} has no slot {slot_name}"
+            f"{type(instance).__name__} {instance.id} has no slot for {predicate}"
         )
-    object.__setattr__(instance, slot_name, values)
+    object.__setattr__(instance, found[1], values)
 
 
 def process_mappings_to_entities(entity_maps):
@@ -144,7 +145,6 @@ def process_mappings_to_entities(entity_maps):
         list
     """
     output_entities = []
-    invalid_relationships = []
 
     for em, inverse in entity_maps:
 
@@ -165,20 +165,10 @@ def process_mappings_to_entities(entity_maps):
             id=o_id,
         )
 
-        # mapping logic
-        # attempt to find relationships and we wnat their inverse
-        found = find_slot_by_curie(relationship)
-        if found:
-            set_slot(new_instance_entity, found[1], [o_id])
-
-            inverse_slot = find_slot_by_curie(inverse.relationship) if inverse else None
-            if inverse_slot:
-                set_slot(new_instance_entity_inverse, inverse_slot[1], [inverse.target_entity_id])
-            elif inverse:
-                logger.info("No slot for inverse predicate_id: %s", inverse.relationship)
-        else:
-            logger.info("Unparseable predicate_id: %s", relationship)
-            invalid_relationships.append(relationship)
+        # The row's statement goes on the subject, and its inverse on the object.
+        set_slot(new_instance_entity, relationship, [o_id])
+        if inverse:
+            set_slot(new_instance_entity_inverse, inverse.relationship, [inverse.target_entity_id])
 
         output_entities.append(new_instance_entity)
         output_entities.append(new_instance_entity_inverse)
@@ -187,9 +177,8 @@ def process_mappings_to_entities(entity_maps):
 
 def prepare_container(output_entities):
     """
-    Processing a list of linkml class output to a container.
-    Each entity goes in the container list that holds the entity with its id,
-    and an entity that holds only an id is left out.
+    Put each entity in the container list that holds the entity with its id,
+    and leave out an entity that holds only an id.
     Args:
         output_entities
     Returns:
