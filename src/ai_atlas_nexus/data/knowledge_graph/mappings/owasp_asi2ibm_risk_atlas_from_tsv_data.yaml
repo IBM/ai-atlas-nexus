@@ -1,144 +1,4 @@
 entries:
-  - id: asi04-agentic-supply-chain-vulnerabilities
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi04-agentic-supply-chain-vulnerabilities
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi04-agentic-supply-chain-vulnerabilities
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi03-identity-and-privilege-abuse
-    type: Risk
-  - id: asi07-insecure-inter-agent-communication
-    type: Risk
-  - id: asi03-identity-and-privilege-abuse
-    type: Risk
-  - id: asi07-insecure-inter-agent-communication
-    type: Risk
-  - id: asi01-agent-goal-hijack
-    type: Risk
-  - id: asi05-unexpected-code-execution
-    type: Risk
-  - id: asi01-agent-goal-hijack
-    type: Risk
-  - id: asi05-unexpected-code-execution
-    type: Risk
-  - id: asi01-agent-goal-hijack
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
-  - id: asi01-agent-goal-hijack
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
-  - id: asi04-agentic-supply-chain-vulnerabilities
-    type: Risk
-  - id: asi04-agentic-supply-chain-vulnerabilities
-    type: Risk
-  - id: asi04-agentic-supply-chain-vulnerabilities
-    type: Risk
-  - id: asi08-cascading-failures
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
-  - id: asi08-cascading-failures
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
-  - id: asi08-cascading-failures
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
-  - id: asi09-human-agent-trust-exploitation
-    type: Risk
-  - id: asi09-human-agent-trust-exploitation
-    type: Risk
-  - id: asi09-human-agent-trust-exploitation
-    type: Risk
-  - id: asi08-cascading-failures
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi05-unexpected-code-execution
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi05-unexpected-code-execution
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi05-unexpected-code-execution
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi05-unexpected-code-execution
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi05-unexpected-code-execution
-    type: Risk
-  - id: asi02-tool-misuse-and-exploitation
-    type: Risk
-  - id: asi05-unexpected-code-execution
-    type: Risk
-  - id: asi03-identity-and-privilege-abuse
-    type: Risk
-  - id: asi07-insecure-inter-agent-communication
-    type: Risk
-  - id: asi09-human-agent-trust-exploitation
-    type: Risk
-  - id: asi09-human-agent-trust-exploitation
-    type: Risk
-  - id: asi09-human-agent-trust-exploitation
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
-  - id: asi03-identity-and-privilege-abuse
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi07-insecure-inter-agent-communication
-    type: Risk
-  - id: asi08-cascading-failures
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
-  - id: asi03-identity-and-privilege-abuse
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi07-insecure-inter-agent-communication
-    type: Risk
-  - id: asi08-cascading-failures
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
-  - id: asi03-identity-and-privilege-abuse
-    type: Risk
-  - id: asi06-memory-and-context-poisoning
-    type: Risk
-  - id: asi07-insecure-inter-agent-communication
-    type: Risk
-  - id: asi08-cascading-failures
-    type: Risk
-  - id: asi10-rogue-agents
-    type: Risk
   - id: asi01-agent-goal-hijack
     related_mappings:
       - aiuc1-req-b003
@@ -657,144 +517,284 @@ entries:
     type: Risk
 rules:
   - id: aiuc1-ctrl-a001-1
+    hasRelatedRisk:
+      - asi04-agentic-supply-chain-vulnerabilities
     type: ControlActivityObligation
   - id: aiuc1-ctrl-a001-1
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityObligation
   - id: aiuc1-ctrl-a001-2
+    hasRelatedRisk:
+      - asi04-agentic-supply-chain-vulnerabilities
     type: ControlActivityObligation
   - id: aiuc1-ctrl-a001-2
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityObligation
   - id: aiuc1-ctrl-a001-3
+    hasRelatedRisk:
+      - asi04-agentic-supply-chain-vulnerabilities
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-a001-3
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-a003-1
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-a003-2
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-a003-3
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-a006-1
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityObligation
   - id: aiuc1-ctrl-a006-2
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityObligation
   - id: aiuc1-ctrl-a006-3
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-b001-1
+    hasRelatedRisk:
+      - asi03-identity-and-privilege-abuse
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b001-1
+    hasRelatedRisk:
+      - asi07-insecure-inter-agent-communication
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b001-2
+    hasRelatedRisk:
+      - asi03-identity-and-privilege-abuse
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-b001-2
+    hasRelatedRisk:
+      - asi07-insecure-inter-agent-communication
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-b003-1
+    hasRelatedRisk:
+      - asi01-agent-goal-hijack
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b003-1
+    hasRelatedRisk:
+      - asi05-unexpected-code-execution
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b003-2
+    hasRelatedRisk:
+      - asi01-agent-goal-hijack
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-b003-2
+    hasRelatedRisk:
+      - asi05-unexpected-code-execution
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-b006-1
+    hasRelatedRisk:
+      - asi01-agent-goal-hijack
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b006-1
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b006-2
+    hasRelatedRisk:
+      - asi01-agent-goal-hijack
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b006-2
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b009-1
+    hasRelatedRisk:
+      - asi04-agentic-supply-chain-vulnerabilities
     type: ControlActivityObligation
   - id: aiuc1-ctrl-b009-2
+    hasRelatedRisk:
+      - asi04-agentic-supply-chain-vulnerabilities
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-b009-3
+    hasRelatedRisk:
+      - asi04-agentic-supply-chain-vulnerabilities
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-c008-1
+    hasRelatedRisk:
+      - asi08-cascading-failures
     type: ControlActivityObligation
   - id: aiuc1-ctrl-c008-1
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityObligation
   - id: aiuc1-ctrl-c008-2
+    hasRelatedRisk:
+      - asi08-cascading-failures
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-c008-2
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-c008-3
+    hasRelatedRisk:
+      - asi08-cascading-failures
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-c008-3
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-d001-1
+    hasRelatedRisk:
+      - asi09-human-agent-trust-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d001-2
+    hasRelatedRisk:
+      - asi09-human-agent-trust-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d001-3
+    hasRelatedRisk:
+      - asi09-human-agent-trust-exploitation
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-d002-1
+    hasRelatedRisk:
+      - asi08-cascading-failures
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d003-1
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d003-1
+    hasRelatedRisk:
+      - asi05-unexpected-code-execution
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d003-2
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d003-2
+    hasRelatedRisk:
+      - asi05-unexpected-code-execution
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d003-3
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d003-3
+    hasRelatedRisk:
+      - asi05-unexpected-code-execution
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d003-4
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-d003-4
+    hasRelatedRisk:
+      - asi05-unexpected-code-execution
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-d003-5
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-d003-5
+    hasRelatedRisk:
+      - asi05-unexpected-code-execution
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-d004-1
+    hasRelatedRisk:
+      - asi02-tool-misuse-and-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-d004-1
+    hasRelatedRisk:
+      - asi05-unexpected-code-execution
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e001-1
+    hasRelatedRisk:
+      - asi03-identity-and-privilege-abuse
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e001-1
+    hasRelatedRisk:
+      - asi07-insecure-inter-agent-communication
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e001-1
+    hasRelatedRisk:
+      - asi09-human-agent-trust-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e003-1
+    hasRelatedRisk:
+      - asi09-human-agent-trust-exploitation
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e003-2
+    hasRelatedRisk:
+      - asi09-human-agent-trust-exploitation
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-e012-1
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-1
+    hasRelatedRisk:
+      - asi03-identity-and-privilege-abuse
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-1
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-1
+    hasRelatedRisk:
+      - asi07-insecure-inter-agent-communication
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-1
+    hasRelatedRisk:
+      - asi08-cascading-failures
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-1
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-2
+    hasRelatedRisk:
+      - asi03-identity-and-privilege-abuse
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-2
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-2
+    hasRelatedRisk:
+      - asi07-insecure-inter-agent-communication
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-2
+    hasRelatedRisk:
+      - asi08-cascading-failures
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-2
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityObligation
   - id: aiuc1-ctrl-e015-3
+    hasRelatedRisk:
+      - asi03-identity-and-privilege-abuse
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-e015-3
+    hasRelatedRisk:
+      - asi06-memory-and-context-poisoning
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-e015-3
+    hasRelatedRisk:
+      - asi07-insecure-inter-agent-communication
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-e015-3
+    hasRelatedRisk:
+      - asi08-cascading-failures
     type: ControlActivityRecommendation
   - id: aiuc1-ctrl-e015-3
+    hasRelatedRisk:
+      - asi10-rogue-agents
     type: ControlActivityRecommendation
   - id: aiuc1-req-b003
     related_mappings:

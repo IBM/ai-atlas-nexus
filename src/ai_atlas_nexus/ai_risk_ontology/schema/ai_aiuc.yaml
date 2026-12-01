@@ -73,6 +73,9 @@ classes:
     description: >-
       An obligation, permission, or prohibition for AI system assurance.
     mixin: true
+    slot_usage:
+      hasRelatedRisk:
+        range: Risk
     slots:
       - hasControlApplication
       - hasEvidenceCategory
@@ -81,6 +84,7 @@ classes:
       - hasRequirement
       - hasRequirementType
       - hasTypicalEvidence
+      - hasRelatedRisk
 
   ControlActivityPermission:
     is_a: Permission
