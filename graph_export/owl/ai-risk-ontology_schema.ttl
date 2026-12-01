@@ -25595,6 +25595,7 @@ adms_status:Deprecated a skos:Concept ;
 skos:broadMatch a owl:ObjectProperty ;
     rdfs:label "broad_mappings" ;
     rdfs:range linkml:Any ;
+    owl:inverseOf skos:narrowMatch ;
     skos:definition "The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked to, is a broader concept than the originating concept." ;
     skos:inScheme nexus:common .
 
@@ -25603,22 +25604,18 @@ skos:broader a owl:ObjectProperty ;
     skos:definition "Related concepts that are broader in scope or hierarchy." ;
     skos:inScheme nexus:common .
 
-skos:closeMatch a owl:ObjectProperty ;
+skos:closeMatch a owl:ObjectProperty,
+        owl:SymmetricProperty ;
     rdfs:label "close_mappings" ;
     rdfs:range linkml:Any ;
     skos:definition "The property is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications." ;
     skos:inScheme nexus:common .
 
-skos:exactMatch a owl:ObjectProperty ;
+skos:exactMatch a owl:ObjectProperty,
+        owl:SymmetricProperty ;
     rdfs:label "exact_mappings" ;
     rdfs:range linkml:Any ;
     skos:definition "The property is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications" ;
-    skos:inScheme nexus:common .
-
-skos:narrowMatch a owl:ObjectProperty ;
-    rdfs:label "narrow_mappings" ;
-    rdfs:range linkml:Any ;
-    skos:definition "The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked to, is a narrower concept than the originating concept." ;
     skos:inScheme nexus:common .
 
 skos:narrower a owl:ObjectProperty ;
@@ -25631,7 +25628,8 @@ skos:note a owl:DatatypeProperty ;
     skos:definition "Free-text editorial notes, source breadcrumbs, or build-time provenance that do not belong in the user-facing description. Opaque to consumers." ;
     skos:inScheme nexus:common .
 
-skos:relatedMatch a owl:ObjectProperty ;
+skos:relatedMatch a owl:ObjectProperty,
+        owl:SymmetricProperty ;
     rdfs:label "related_mappings" ;
     rdfs:range linkml:Any ;
     skos:definition "The property skos:relatedMatch is used to state an associative mapping link between two concepts." ;
@@ -26192,6 +26190,12 @@ dcterms:conformsTo a owl:ObjectProperty ;
     rdfs:label "url" ;
     rdfs:range xsd:anyURI ;
     skos:definition "An optional URL associated with this instance." ;
+    skos:inScheme nexus:common .
+
+skos:narrowMatch a owl:ObjectProperty ;
+    rdfs:label "narrow_mappings" ;
+    rdfs:range linkml:Any ;
+    skos:definition "The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked to, is a narrower concept than the originating concept." ;
     skos:inScheme nexus:common .
 
 adms:status a owl:ObjectProperty ;
