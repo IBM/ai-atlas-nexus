@@ -27119,8 +27119,7 @@ airo:isUsedWithinLocality a owl:ObjectProperty ;
 
 dpv:Recommendation a owl:Class ;
     rdfs:label "Recommendation" ;
-    rdfs:subClassOf nexus:ControlActivityRecommendation,
-        dpv:Rule ;
+    rdfs:subClassOf dpv:Rule ;
     skos:definition "A rule describing a recommendation for performing an activity" ;
     skos:exactMatch nexus:Recommendation ;
     skos:inScheme nexus:common .
@@ -27570,8 +27569,7 @@ nexus:sourcemetadata a owl:Class ;
 
 airo:AILifecyclePhase a owl:Class ;
     rdfs:label "AiLifecyclePhase" ;
-    rdfs:subClassOf [ owl:unionOf ( nexus:AiModelValidation nexus:DataPreprocessing ) ],
-        <http://schema.org/Thing> ;
+    rdfs:subClassOf <http://schema.org/Thing> ;
     skos:definition "A Phase of AI lifecycle which indicates evolution of the system from conception through retirement." ;
     skos:exactMatch nexus:AiLifecyclePhase ;
     skos:inScheme nexus:ai_system .
@@ -27673,16 +27671,14 @@ dpv:ManagementStandard a owl:Class ;
 
 dpv:Obligation a owl:Class ;
     rdfs:label "Obligation" ;
-    rdfs:subClassOf nexus:ControlActivityObligation,
-        dpv:Rule ;
+    rdfs:subClassOf dpv:Rule ;
     skos:definition "A rule describing an obligation for performing an activity" ;
     skos:exactMatch nexus:Obligation ;
     skos:inScheme nexus:common .
 
 dpv:Permission a owl:Class ;
     rdfs:label "Permission" ;
-    rdfs:subClassOf nexus:ControlActivityPermission,
-        dpv:Rule ;
+    rdfs:subClassOf dpv:Rule ;
     skos:definition "A rule describing a permission to perform an activity" ;
     skos:exactMatch nexus:Permission ;
     skos:inScheme nexus:common .
@@ -27698,16 +27694,14 @@ dpv:Policy a owl:Class ;
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
-        <http://schema.org/Thing>,
-        nexus:LLMQuestionPolicy ;
+        <http://schema.org/Thing> ;
     skos:definition "A guidance document outlining any of: procedures, plans, principles, decisions, intent, or protocols." ;
     skos:exactMatch nexus:Policy ;
     skos:inScheme nexus:common .
 
 dpv:Prohibition a owl:Class ;
     rdfs:label "Prohibition" ;
-    rdfs:subClassOf nexus:ControlActivityProhibition,
-        dpv:Rule ;
+    rdfs:subClassOf dpv:Rule ;
     skos:definition "A rule describing a prohibition to perform an activity" ;
     skos:exactMatch nexus:Prohibition ;
     skos:inScheme nexus:common .
@@ -27759,8 +27753,7 @@ nexus:Control a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty nexus:hasExternalReference ],
-        <http://schema.org/Thing>,
-        airo:RiskControl ;
+        <http://schema.org/Thing> ;
     skos:definition "A measure that maintains and/or modifies" ;
     skos:exactMatch nexus:Control ;
     skos:inScheme nexus:common .
@@ -28234,8 +28227,7 @@ nexus:BaseAi a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom airo:AiCapability ;
             owl:onProperty nexus:performsTask ],
-        <http://schema.org/Thing>,
-        nexus:AiModel ;
+        <http://schema.org/Thing> ;
     skos:definition "Any type of AI, be it a LLM, RL agent, SVM, etc." ;
     skos:inScheme nexus:ai_system .
 
@@ -28513,7 +28505,6 @@ skos:Collection a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ owl:unionOf ( nexus:AiTaskDomain nexus:AiTaskGroup nexus:CapabilityDomain nexus:CapabilityGroup nexus:RiskControlGroup nexus:RiskGroup nexus:StakeholderGroup ) ],
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty nexus:belongsToDomain ],
@@ -28660,7 +28651,6 @@ dpv:Rule a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ owl:unionOf ( nexus:AttributeConditionRule nexus:ControlActivity dpv:Obligation dpv:Permission dpv:Prohibition dpv:Recommendation nexus:Requirement ) ],
         [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
@@ -28764,7 +28754,6 @@ nexus:Entry a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
-        [ owl:unionOf ( nexus:Adapter airo:AISystem airo:AiCapability ai:Capability dpv:Certification airo:Domain dpv:ManagementStandard nexus:LLMIntrinsic airo:LocalityOfUse dpv:Principle airo:Purpose airo:Risk nexus:Term ) ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
@@ -28810,7 +28799,6 @@ skos:ConceptScheme a owl:Class ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty <http://schema.org/version> ],
-        [ owl:unionOf ( nexus:AiEvaluationStandardTaxonomy nexus:AiTaskTaxonomy nexus:CapabilityTaxonomy nexus:RiskControlGroupTaxonomy nexus:RiskTaxonomy ) ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
@@ -28918,7 +28906,6 @@ airo:hasLicense a owl:ObjectProperty ;
         [ a owl:Restriction ;
             owl:allValuesFrom linkml:Any ;
             owl:onProperty skos:exactMatch ],
-        [ owl:unionOf ( airo:AIComponent dqv:Metric dqv:QualityMeasurement airo:AILifecyclePhase nexus:BaseAi nexus:benchmarkmetadatacard skos:Concept dpv:Consequence nexus:Control <http://schema.org/Dataset> airo:Documentation nexus:Entry nexus:evaluationresultrecord skos:Collection dpv:Impact dpv:IncidentStatus airo:Input nexus:LargeLanguageModelFamily airo:License dpv:Likelihood nexus:metricconfig airo:Modality nexus:modelinfo <http://schema.org/Organization> dpv:Policy dpv_risk:Incident dpv:Rule nexus:scoredetails dpv:Severity nexus:sourcedata nexus:sourcemetadata airo:Stakeholder skos:ConceptScheme nexus:ThirdPartyEvaluationEngagement nexus:Vocabulary ) ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/name> ],
@@ -33989,8 +33976,7 @@ dpv:Region a owl:Class ;
 
 skos:Concept a owl:Class ;
     rdfs:label "Concept" ;
-    rdfs:subClassOf [ owl:unionOf ( nexus:CapabilityConcept airo:RiskConcept ) ],
-        [ a owl:Restriction ;
+    rdfs:subClassOf [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
