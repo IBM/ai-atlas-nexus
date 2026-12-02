@@ -104,8 +104,8 @@ The generated Pydantic model doesn't enforce LinkML rules, so the requirement is
 The checklist model reuses the W3C [Evaluation and Report Language (EARL)](https://www.w3.org/TR/EARL10-Schema/),
 [PROV-O](https://www.w3.org/TR/prov-o/), [Dublin Core terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
 and the [Data Privacy Vocabulary (DPV)](https://w3id.org/dpv) 2.1. The mappings are recorded in the schema as
-`class_uri`, `slot_uri`, `meaning`, `close_mappings` and `related_mappings`, so they carry through to the RDF and OWL
-exports.
+`class_uri`, `slot_uri`, `meaning`, `close_mappings`, `related_mappings` and `broad_mappings`, so they carry through to
+the RDF and OWL exports.
 
 In EARL, an `earl:Assertion` links an `earl:subject`, an `earl:test` and an `earl:result`, and the `earl:TestResult`
 carries the `earl:outcome`. `ConditionAssessment` flattens the assertion and its result into one row, so it is a
@@ -136,8 +136,10 @@ close rather than exact match for `earl:Assertion`.
 | `assessesCondition`     | `earl:test`                           |                                           |                   |
 | `hasConformanceOutcome` | `earl:outcome`                        | `dpv:hasComplianceStatus`                 |                   |
 | `justification`         | `nexus:justification`                 |                                           | `earl:info`       |
-| `hasPrinciple`          | `dpv:isPartOf`                        |                                           |                   |
+| `hasPrinciple`          | `nexus:hasPrinciple`                  |                                           |                   |
 | `hasRule`               | `dpv:hasRule`                         |                                           |                   |
+
+`hasPrinciple` has the broad mapping `dpv:isPartOf`.
 
 ### Outcomes (`ConformanceOutcome`)
 

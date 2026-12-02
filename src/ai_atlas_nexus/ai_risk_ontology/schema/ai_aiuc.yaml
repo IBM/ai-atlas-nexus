@@ -153,8 +153,9 @@ slots:
     inlined: false
     description: A collection of keywords
   hasPrinciple:
-    slot_uri: dpv:isPartOf
-    domain: Entry
+    slot_uri: nexus:hasPrinciple
+    broad_mappings:
+      - dpv:isPartOf
     range: Principle
     multivalued: true
     inlined: false
@@ -192,7 +193,7 @@ slots:
     description: The evidence is usually found here
   isApplicableToCapability:
     slot_uri: nexus:isApplicableToCapability
-    domain: ControlActivity
+    domain: Rule
     range: AiTask
     multivalued: true
     inlined: false

@@ -85,7 +85,6 @@ classes:
       - hasRelatedAction
       - isDefinedByTaxonomy
       - isPartOf
-      - detectsRiskConcept
 
   RiskConcept:
     is_a: Concept
