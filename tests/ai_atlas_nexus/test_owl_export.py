@@ -1,27 +1,24 @@
-"""Coverage for the ``regenerate_owl_schema`` Makefile flags.
+"""Checks the gen-owl flags of ``regenerate_owl_schema`` and their effect on the export.
 
-The OWL export needs two non-default ``gen-owl`` flags::
+Each flag, and what the export holds without it::
 
-    --no-use-native-uris                external slot_uri / class_uri values become the
-                                        RDF subject instead of the nexus: native name
-    --default-permissible-value-type    enum permissible values are typed skos:Concept
-      http://...skos/core#Concept       instead of owl:Class
+    --no-use-native-uris
+        nexus: names in place of each external slot_uri and class_uri, so no link to
+        AIRO, DPV, schema.org or DCMI
+    --default-permissible-value-type http://www.w3.org/2004/02/skos/core#Concept
+        permissible values typed owl:Class
+    --skip-vacuous-min-zero-cardinality-axioms
+        owl:minCardinality 0 restrictions, which OWL 2 DL forbids on a transitive slot
+    --skip-abstract-class-as-unionof-subclasses
+        each abstract class a subclass of the union of its is_a children, so dpv:Policy
+        is equivalent to its only child, LLMQuestionPolicy
 
-Without them the published ontology asserts no relationship to AIRO, DPV, schema.org
-or DCMI, and types SKOS concepts as OWL classes.
+Two layers, both reading the files on disk:
 
-Coverage is deliberately two-layered:
+1. The Makefile recipe passes each flag.
+2. The committed export shows each flag's effect.
 
-1. **Makefile declares the flags** -- catches a flag being dropped from the build
-   configuration, even before anyone regenerates.
-2. **The committed artifact obeys them** -- catches the published deliverable drifting
-   from the build configuration. This is the file consumers actually download, so it is
-   the layer that matters most.
-
-Note both layers read real files on disk. Constructing ``OwlSchemaGenerator`` in-process
-with the flags passed as Python kwargs would be tautological: it would assert that
-gen-owl honours its own arguments (an upstream concern) while passing regardless of what
-the Makefile says.
+Running ``OwlSchemaGenerator`` inside the test would pass whatever the Makefile says.
 """
 
 import re
@@ -108,7 +105,7 @@ def owl_graph():
 
 
 class TestMakefileDeclaresOwlFlags:
-    """The gen-owl invocation carries both non-default flags."""
+    """The gen-owl invocation carries the non-default flags."""
 
     def test_declares_no_use_native_uris(self, owl_recipe):
         assert "--no-use-native-uris" in owl_recipe, (
@@ -124,6 +121,18 @@ class TestMakefileDeclaresOwlFlags:
         assert "http://www.w3.org/2004/02/skos/core#Concept" in owl_recipe, (
             "--default-permissible-value-type must be skos:Concept; gen-owl otherwise "
             "defaults to owl:Class, typing SKOS concepts as OWL classes."
+        )
+
+    def test_declares_skip_vacuous_min_zero_cardinality_axioms(self, owl_recipe):
+        assert "--skip-vacuous-min-zero-cardinality-axioms" in owl_recipe, (
+            "regenerate_owl_schema must pass --skip-vacuous-min-zero-cardinality-axioms, "
+            "otherwise a transitive slot gets an owl:minCardinality 0 restriction."
+        )
+
+    def test_declares_skip_abstract_class_as_unionof_subclasses(self, owl_recipe):
+        assert "--skip-abstract-class-as-unionof-subclasses" in owl_recipe, (
+            "regenerate_owl_schema must pass --skip-abstract-class-as-unionof-subclasses, "
+            "otherwise an abstract class with one child becomes equivalent to it."
         )
 
 
@@ -186,4 +195,54 @@ class TestOwlArtifactHonoursFlags:
         assert rdflib.OWL.Class not in types, (
             f"{_MINTED_PERMISSIBLE_VALUE} is typed owl:Class; a permissible value is an "
             "individual, not a class."
+        )
+
+    def test_no_min_zero_cardinality_restriction(self, owl_graph):
+        """--skip-vacuous-min-zero-cardinality-axioms.
+
+        owl:minCardinality 0 holds for every individual, so it says nothing, and OWL 2 DL
+        allows no cardinality restriction on a transitive property.
+        """
+        zeros = [
+            restriction
+            for restriction, value in owl_graph.subject_objects(rdflib.OWL.minCardinality)
+            if value.toPython() == 0
+        ]
+        assert not zeros, (
+            f"The OWL export holds {len(zeros)} owl:minCardinality 0 restrictions. The "
+            "artifact was generated without --skip-vacuous-min-zero-cardinality-axioms; "
+            "regenerate with `make regenerate_owl_schema`."
+        )
+
+    def test_no_covering_axiom_for_abstract_classes(self, owl_graph):
+        """--skip-abstract-class-as-unionof-subclasses.
+
+        The covering axiom makes an abstract class a subclass of the union of its is_a
+        children. With one child that is the child itself, and the two are equivalent.
+        """
+        subclass_of = set(owl_graph.subject_objects(rdflib.RDFS.subClassOf))
+        regenerate = (
+            "The artifact was generated without "
+            "--skip-abstract-class-as-unionof-subclasses; regenerate with "
+            "`make regenerate_owl_schema`."
+        )
+        covered = sorted(
+            owl_graph.qname(cls)
+            for cls, superclass in subclass_of
+            if (superclass, rdflib.OWL.unionOf, None) in owl_graph
+        )
+        assert not covered, (
+            f"The OWL export makes these classes subclasses of a union: {covered}. "
+            + regenerate
+        )
+        equivalent = sorted(
+            f"{owl_graph.qname(cls)} = {owl_graph.qname(superclass)}"
+            for cls, superclass in subclass_of
+            if isinstance(superclass, rdflib.URIRef)
+            and cls < superclass
+            and (superclass, cls) in subclass_of
+        )
+        assert not equivalent, (
+            f"The OWL export makes these classes subclasses of each other: {equivalent}. "
+            + regenerate
         )

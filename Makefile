@@ -58,6 +58,8 @@ regenerate_owl_schema:
 	gen-owl $(SOURCE_SCHEMA_PATH)/${LINKML_SCHEMA_NAME}.yaml --metadata-profile 'linkml' \
 	--no-use-native-uris \
 	--default-permissible-value-type 'http://www.w3.org/2004/02/skos/core#Concept' \
+	--skip-vacuous-min-zero-cardinality-axioms \
+	--skip-abstract-class-as-unionof-subclasses \
 	> graph_export/owl/${LINKML_SCHEMA_NAME}_schema.ttl
 
 regenerate_risk_atlas_as_tex:
