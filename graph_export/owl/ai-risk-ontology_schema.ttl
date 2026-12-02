@@ -27235,6 +27235,13 @@ nexus:hasMetrics a owl:DatatypeProperty ;
     skos:definition "The specific performance metrics used to assess models (e.g., accuracy, F1 score, precision, recall)." ;
     skos:inScheme nexus:ai_eval .
 
+nexus:hasPrinciple a owl:ObjectProperty ;
+    rdfs:label "hasPrinciple" ;
+    rdfs:range dpv:Principle ;
+    skos:broadMatch dpv:isPartOf ;
+    skos:definition "The principle(s) this entry is composed of or belongs to" ;
+    skos:inScheme nexus:ai_aiuc .
+
 nexus:hasResources a owl:DatatypeProperty ;
     rdfs:label "hasResources" ;
     skos:definition "Links to relevant resources, such as repositories or papers related to the benchmark." ;
@@ -27250,7 +27257,7 @@ nexus:implementedByAdapter a owl:ObjectProperty ;
 
 nexus:isApplicableToCapability a owl:ObjectProperty ;
     rdfs:label "isApplicableToCapability" ;
-    rdfs:domain nexus:ControlActivity ;
+    rdfs:domain dpv:Rule ;
     rdfs:range airo:AiCapability ;
     skos:definition "This evidence only applies to AI systems with this capability" ;
     skos:inScheme nexus:ai_aiuc .
@@ -27329,13 +27336,6 @@ dpv:Recommendation a owl:Class ;
     skos:definition "A rule describing a recommendation for performing an activity" ;
     skos:exactMatch nexus:Recommendation ;
     skos:inScheme nexus:common .
-
-dpv:isPartOf a owl:ObjectProperty ;
-    rdfs:label "hasPrinciple" ;
-    rdfs:domain nexus:Entry ;
-    rdfs:range dpv:Principle ;
-    skos:definition "The principle(s) this entry is composed of or belongs to" ;
-    skos:inScheme nexus:ai_aiuc .
 
 dqv:hasQualityMeasurement a owl:ObjectProperty ;
     rdfs:label "hasEvaluation" ;
@@ -27842,10 +27842,10 @@ nexus:modelinfo a owl:Class ;
 
 nexus:requiredByTask a owl:ObjectProperty ;
     rdfs:label "requiredByTask" ;
-    rdfs:domain nexus:Entry ;
+    rdfs:domain ai:Capability ;
     rdfs:range linkml:Any ;
     owl:inverseOf nexus:requiresCapability ;
-    skos:definition "Indicates that this entry is required to perform a specific AI task." ;
+    skos:definition "Indicates that this capability is required to perform a specific AI task." ;
     skos:inScheme nexus:common .
 
 nexus:scoredetails a owl:Class ;
@@ -28095,10 +28095,10 @@ dpv:ManagementStandard a owl:Class ;
     rdfs:label "EvaluationStandard" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty dpv:isPartOf ],
+            owl:onProperty nexus:hasPrinciple ],
         [ a owl:Restriction ;
             owl:allValuesFrom dpv:Principle ;
-            owl:onProperty dpv:isPartOf ],
+            owl:onProperty nexus:hasPrinciple ],
         nexus:Entry ;
     skos:definition "A standard defining minimum conditions, processes, or independence criteria required for conducting AI evaluations" ;
     skos:exactMatch nexus:EvaluationStandard ;
@@ -28303,9 +28303,6 @@ nexus:LargeLanguageModel a owl:Class ;
             owl:onProperty nexus:hasInputModality ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty nexus:requiresCapability ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:supported_languages ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
@@ -28349,9 +28346,6 @@ nexus:LargeLanguageModel a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty nexus:supported_languages ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Any ;
-            owl:onProperty nexus:requiresCapability ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:LargeLanguageModelFamily ;
             owl:onProperty <http://schema.org/isPartOf> ],
@@ -28464,9 +28458,6 @@ nexus:Adapter a owl:Class ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Any ;
-            owl:onProperty nexus:requiresCapability ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:Vocabulary ;
             owl:onProperty nexus:isDefinedByVocabulary ],
         [ a owl:Restriction ;
@@ -28475,9 +28466,6 @@ nexus:Adapter a owl:Class ;
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:LargeLanguageModel ;
             owl:onProperty nexus:adaptsModel ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:requiresCapability ],
         nexus:Entry,
         nexus:LargeLanguageModel ;
     skos:definition "Adapter-based methods add extra trainable parameters after the attention and fully-connected layers of a frozen pretrained model to reduce memory-usage and speed up training. The adapters are typically small but demonstrate comparable performance to a fully finetuned model and enable training larger models with fewer resources. (https://huggingface.co/docs/peft/en/conceptual_guides/adapter)" ;
@@ -28594,7 +28582,7 @@ nexus:Requirement a owl:Class ;
             owl:onProperty nexus:hasKeywords ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty dpv:isPartOf ],
+            owl:onProperty nexus:hasPrinciple ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
@@ -28627,7 +28615,7 @@ nexus:Requirement a owl:Class ;
             owl:onProperty nexus:hasRequirementType ],
         [ a owl:Restriction ;
             owl:allValuesFrom dpv:Principle ;
-            owl:onProperty dpv:isPartOf ],
+            owl:onProperty nexus:hasPrinciple ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty dpv:hasRule ],
@@ -29150,13 +29138,7 @@ airo:Risk a owl:Class ;
             owl:onProperty nexus:phase ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty nexus:detectsRiskConcept ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:phase ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom airo:RiskConcept ;
-            owl:onProperty nexus:detectsRiskConcept ],
         [ a owl:Restriction ;
             owl:allValuesFrom nexus:RiskGroup ;
             owl:onProperty <http://schema.org/isPartOf> ],
@@ -29627,9 +29609,6 @@ nexus:Entry a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty <http://schema.org/isPartOf> ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Any ;
-            owl:onProperty nexus:requiredByTask ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty nexus:isDefinedByVocabulary ],
         [ a owl:Restriction ;
@@ -29651,9 +29630,6 @@ nexus:Entry a owl:Class ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty nexus:hasExternalReference ],
         [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Any ;
-            owl:onProperty nexus:requiresCapability ],
-        [ a owl:Restriction ;
             owl:allValuesFrom skos:ConceptScheme ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ owl:unionOf ( nexus:Adapter airo:AISystem airo:AiCapability ai:Capability dpv:Certification airo:Domain dpv:ManagementStandard nexus:LLMIntrinsic airo:LocalityOfUse dpv:Principle airo:Purpose airo:Risk nexus:Term ) ],
@@ -29662,25 +29638,13 @@ nexus:Entry a owl:Class ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty nexus:requiredByTask ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty nexus:hasExternalReference ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty <http://schema.org/isPartOf> ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:implementedByAdapter ],
-        [ a owl:Restriction ;
             owl:allValuesFrom airo:Documentation ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom linkml:Any ;
-            owl:onProperty nexus:implementedByAdapter ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:requiresCapability ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByVocabulary ],

@@ -21080,15 +21080,6 @@ class Entry(Entity):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -21194,15 +21185,6 @@ class Term(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -21297,15 +21279,6 @@ class Principle(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -22023,15 +21996,6 @@ class Certification(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -22069,9 +22033,9 @@ class EvaluationStandard(Entry):
     linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'class_uri': 'dpv:ManagementStandard',
          'from_schema': 'https://w3id.org/ai-atlas-nexus/common'})
 
-    hasPrinciple: Optional[list[str]] = Field(default=None, description="""The principle(s) this entry is composed of or belongs to""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
+    hasPrinciple: Optional[list[str]] = Field(default=None, description="""The principle(s) this entry is composed of or belongs to""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['dpv:isPartOf'],
          'domain_of': ['EvaluationStandard', 'Requirement'],
-         'slot_uri': 'dpv:isPartOf'} })
+         'slot_uri': 'nexus:hasPrinciple'} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',
@@ -22129,15 +22093,6 @@ class EvaluationStandard(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -22232,15 +22187,6 @@ class LocalityOfUse(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -22761,10 +22707,6 @@ class Risk(RiskConcept, Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    detectsRiskConcept: Optional[list[str]] = Field(default=None, description="""The property airo:detectsRiskConcept indicates the control used for detecting risks, risk sources, consequences, and impacts.""", json_schema_extra = { "linkml_meta": {'domain': 'RiskControl',
-         'domain_of': ['Risk', 'RiskControl'],
-         'exact_mappings': ['airo:detectsRiskConcept'],
-         'inverse': 'isDetectedBy'} })
     tag: Optional[str] = Field(default=None, description="""A shost version of the name""", json_schema_extra = { "linkml_meta": {'domain_of': ['Risk']} })
     risk_type: Optional[str] = Field(default=None, description="""Annotation whether an AI risk occurs at input or output or is non-technical.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Risk']} })
     phase: Optional[str] = Field(default=None, description="""Annotation whether an AI risk shows specifically during the training-tuning or inference phase.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Risk']} })
@@ -22808,15 +22750,6 @@ class Risk(RiskConcept, Entry):
          'close_mappings': ['rdfs:seeAlso'],
          'domain_of': ['Control', 'Entry'],
          'slot_uri': 'nexus:hasExternalReference'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -22863,7 +22796,7 @@ class RiskControl(RiskConcept, Control):
          'mixins': ['RiskConcept']})
 
     detectsRiskConcept: Optional[list[str]] = Field(default=None, description="""The property airo:detectsRiskConcept indicates the control used for detecting risks, risk sources, consequences, and impacts.""", json_schema_extra = { "linkml_meta": {'domain': 'RiskControl',
-         'domain_of': ['Risk', 'RiskControl'],
+         'domain_of': ['RiskControl'],
          'exact_mappings': ['airo:detectsRiskConcept'],
          'inverse': 'isDetectedBy'} })
     mitigatesRiskConcept: Optional[list[str]] = Field(default=None, description="""Indicates the control used for mitigating risks, risk sources, consequences, and impacts.""", json_schema_extra = { "linkml_meta": {'domain': 'RiskControl',
@@ -23024,7 +22957,7 @@ class Action(RiskControl):
          'slot_uri': 'nexus:isDefinedByTaxonomy'} })
     hasAiActorTask: Optional[list[str]] = Field(default=None, description="""Pertinent AI Actor Tasks for each subcategory. Not every AI Actor Task listed will apply to every suggested action in the subcategory (i.e., some apply to AI development and others apply to AI deployment).""", json_schema_extra = { "linkml_meta": {'domain_of': ['Action']} })
     detectsRiskConcept: Optional[list[str]] = Field(default=None, description="""The property airo:detectsRiskConcept indicates the control used for detecting risks, risk sources, consequences, and impacts.""", json_schema_extra = { "linkml_meta": {'domain': 'RiskControl',
-         'domain_of': ['Risk', 'RiskControl'],
+         'domain_of': ['RiskControl'],
          'exact_mappings': ['airo:detectsRiskConcept'],
          'inverse': 'isDetectedBy'} })
     mitigatesRiskConcept: Optional[list[str]] = Field(default=None, description="""Indicates the control used for mitigating risks, risk sources, consequences, and impacts.""", json_schema_extra = { "linkml_meta": {'domain': 'RiskControl',
@@ -23984,10 +23917,10 @@ class Capability(CapabilityConcept, Entry):
                                            'range': 'AiTask'}}})
 
     requiredByTask: Optional[list[str]] = Field(default=None, description="""Indicates that this capability is required to perform a specific AI task. This links abstract capabilities (technical abilities) to concrete tasks (application-level operations). An AI system with this capability can perform tasks that require it.""", json_schema_extra = { "linkml_meta": {'domain': 'Capability',
-         'domain_of': ['Entry', 'Capability'],
+         'domain_of': ['Capability'],
          'inverse': 'requiresCapability'} })
     implementedByAdapter: Optional[list[str]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Capability',
-         'domain_of': ['Entry', 'Capability'],
+         'domain_of': ['Capability'],
          'inverse': 'implementsCapability'} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
@@ -24046,9 +23979,6 @@ class Capability(CapabilityConcept, Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -24287,15 +24217,6 @@ class AiSystem(BaseAi, Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -24438,15 +24359,6 @@ class AiAgent(AiSystem):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -24544,9 +24456,7 @@ class AiTask(Entry):
                                                'name': 'requiresCapability',
                                                'range': 'Capability'}}})
 
-    requiresCapability: Optional[list[str]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'AiTask',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
+    requiresCapability: Optional[list[str]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'AiTask', 'domain_of': ['AiTask'], 'inverse': 'requiredByTask'} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',
@@ -24604,12 +24514,6 @@ class AiTask(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -25180,15 +25084,6 @@ class Purpose(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -25283,15 +25178,6 @@ class Domain(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -25469,9 +25355,6 @@ class LargeLanguageModel(AiModel):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
     hasEvaluation: Optional[list[str]] = Field(default=None, description="""A relationship indicating that an entity has an AI evaluation result.""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiModel', 'ThirdPartyEvaluationEngagement'],
          'slot_uri': 'dqv:hasQualityMeasurement'} })
     architecture: Optional[str] = Field(default=None, description="""A description of the architecture of an AI such as 'Decoder-only'.""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiModel']} })
@@ -27048,9 +26931,6 @@ class Adapter(LargeLanguageModel, Entry):
     hasCapability: Optional[list[str]] = Field(default=None, description="""Indicates the technical capabilities this entry possesses.
 """, json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem', 'Adapter', 'LLMIntrinsic'],
          'slot_uri': 'tech:hasCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
     numParameters: Optional[int] = Field(default=None, description="""A property indicating the number of parameters in a LLM.""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['LargeLanguageModel']} })
     numTrainingTokens: Optional[int] = Field(default=None, description="""The number of tokens a AI model was trained on.""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['LargeLanguageModel']} })
     contextWindowSize: Optional[int] = Field(default=None, description="""The total length, in bytes, of an AI model's context window.""", ge=0, json_schema_extra = { "linkml_meta": {'domain_of': ['LargeLanguageModel']} })
@@ -27090,12 +26970,6 @@ class Adapter(LargeLanguageModel, Entry):
          'close_mappings': ['rdfs:seeAlso'],
          'domain_of': ['Control', 'Entry'],
          'slot_uri': 'nexus:hasExternalReference'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -27230,15 +27104,6 @@ class LLMIntrinsic(Entry):
                        'AiTaskGroup',
                        'Stakeholder'],
          'slot_uri': 'schema:isPartOf'} })
-    requiredByTask: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry is required to perform a specific AI task.""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'requiresCapability'} })
-    requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
-         'inverse': 'requiredByTask'} })
-    implementedByAdapter: Optional[list[Any]] = Field(default=None, description="""Indicates that this capability is implemented by a specific adapter. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is added/extended via adapters).""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
-         'domain_of': ['Entry', 'Capability'],
-         'inverse': 'implementsCapability'} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     id: str = Field(default=..., description="""A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entity'], 'slot_uri': 'schema:identifier'} })
@@ -27320,7 +27185,7 @@ class ControlActivity(Rule):
     hasTypicalLocation: Optional[list[str]] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalLocation'} })
-    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
+    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'Rule',
          'domain_of': ['ControlActivity', 'Requirement'],
          'slot_uri': 'nexus:isApplicableToCapability'} })
     hasRequirement: Optional[str] = Field(default=None, description="""This requirement this rule belongs to""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
@@ -27422,7 +27287,7 @@ class ControlActivityPermission(ControlActivity, Permission):
     hasTypicalLocation: Optional[list[str]] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalLocation'} })
-    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
+    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'Rule',
          'domain_of': ['ControlActivity', 'Requirement'],
          'slot_uri': 'nexus:isApplicableToCapability'} })
     hasRequirement: Optional[str] = Field(default=None, description="""This requirement this rule belongs to""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
@@ -27524,7 +27389,7 @@ class ControlActivityProhibition(ControlActivity, Prohibition):
     hasTypicalLocation: Optional[list[str]] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalLocation'} })
-    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
+    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'Rule',
          'domain_of': ['ControlActivity', 'Requirement'],
          'slot_uri': 'nexus:isApplicableToCapability'} })
     hasRequirement: Optional[str] = Field(default=None, description="""This requirement this rule belongs to""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
@@ -27626,7 +27491,7 @@ class ControlActivityObligation(ControlActivity, Obligation):
     hasTypicalLocation: Optional[list[str]] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalLocation'} })
-    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
+    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'Rule',
          'domain_of': ['ControlActivity', 'Requirement'],
          'slot_uri': 'nexus:isApplicableToCapability'} })
     hasRequirement: Optional[str] = Field(default=None, description="""This requirement this rule belongs to""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
@@ -27728,7 +27593,7 @@ class ControlActivityRecommendation(ControlActivity, Recommendation):
     hasTypicalLocation: Optional[list[str]] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalLocation'} })
-    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
+    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'Rule',
          'domain_of': ['ControlActivity', 'Requirement'],
          'slot_uri': 'nexus:isApplicableToCapability'} })
     hasRequirement: Optional[str] = Field(default=None, description="""This requirement this rule belongs to""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
@@ -27833,10 +27698,10 @@ class Requirement(Rule):
     hasKeywords: Optional[list[str]] = Field(default=None, description="""A collection of keywords""", json_schema_extra = { "linkml_meta": {'domain': 'Requirement',
          'domain_of': ['Requirement'],
          'slot_uri': 'nexus:hasKeywords'} })
-    hasPrinciple: Optional[list[str]] = Field(default=None, description="""The principle(s) this entry is composed of or belongs to""", json_schema_extra = { "linkml_meta": {'domain': 'Entry',
+    hasPrinciple: Optional[list[str]] = Field(default=None, description="""The principle(s) this entry is composed of or belongs to""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['dpv:isPartOf'],
          'domain_of': ['EvaluationStandard', 'Requirement'],
-         'slot_uri': 'dpv:isPartOf'} })
-    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
+         'slot_uri': 'nexus:hasPrinciple'} })
+    isApplicableToCapability: Optional[list[str]] = Field(default=None, description="""This evidence only applies to AI systems with this capability""", json_schema_extra = { "linkml_meta": {'domain': 'Rule',
          'domain_of': ['ControlActivity', 'Requirement'],
          'slot_uri': 'nexus:isApplicableToCapability'} })
     hasRequirementType: Optional[AIUC1RequirementType] = Field(default=None, description="""The requirement type of whether this is preventive, detective, etc.""", json_schema_extra = { "linkml_meta": {'domain': 'Any',

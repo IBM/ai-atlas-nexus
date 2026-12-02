@@ -38,7 +38,7 @@ Policy(id="p", name="p", hasJurisdiction=["EU"])
 | `type` is now a slot on `Entity`. The default (e.g. `type="Risk"`) is unchanged.                                                                       | None for loading data. Code that introspects `linkml_meta` per class should read it from `Entity`. |
 | `Certification` is no longer `abstract`.                                                                                                               | It can now be instantiated directly. Remove any code that relied on it being rejected.             |
 | `Group.broader` and `Group.narrower` are now `Group` references (they were untyped). `broader` previously used the wrong `slot_uri` (`skos:narrower`). | Use group ids. Re-check any RDF consumers of `broader`.                                            |
-| `hasPrinciple` now applies to any `Entry`, not only `Requirement`.                                                                                     | Additive.                                                                                          |
+| `hasPrinciple` is on `EvaluationStandard` as well as `Requirement`, and its RDF predicate is `nexus:hasPrinciple`.                                     | Additive in Python. RDF consumers: see [RDF and graph exports](#rdf-and-graph-exports).            |
 | `isProvidedBy` is now defined on `BaseAi` through `slot_usage` (range `AiProvider`). The Python type is still `Optional[str]`.                         | None in Python. The RDF predicate for AI systems is `airo:isProvidedBy`.                           |
 | `hasCapability` no longer declares `inverse: implementsCapability`.                                                                                    | Do not rely on automatic inverse traversal. Query both directions explicitly.                      |
 
@@ -55,6 +55,7 @@ exports will could stop matching.**
 | `LLMIntrinsic` class       | `ai:Capability`      | `nexus:LLMIntrinsic` (`ai:Capability` is now a `broad_mapping`)     |
 | `isDefinedByTaxonomy`      | `schema:isPartOf`    | `nexus:isDefinedByTaxonomy`                                         |
 | `isDefinedByVocabulary`    | `schema:isPartOf`    | `nexus:isDefinedByVocabulary`                                       |
+| `hasPrinciple`             | `dpv:isPartOf`       | `nexus:hasPrinciple` (`dpv:isPartOf` is now a `broad_mapping`)      |
 | Domain-membership slot     | `schema:isPartOf`    | `nexus:belongsToDomain`                                             |
 | Capability to AI inverse   | `tech:hasCapability` | `nexus:possessedByAi`                                               |
 | `hasImplementation`        | `schema:url`         | `nexus:hasImplementation`                                           |
@@ -68,7 +69,7 @@ The old `schema:` and `skos:` terms are kept as `broad_mappings` or
 `exact_mappings` where there is a valid mapping. To find the old behaviour,
 query the mapping annotations instead of the primary URI.
 
-**Action:** search your queries for the old terms (e.g. `grep -rn "schema:isPartOf\|dpv-risk\|adms-status"`)
+**Action:** search your queries for the old terms (e.g. `grep -rn "schema:isPartOf\|dpv:isPartOf\|dpv-risk\|adms-status"`)
 and update them. Regenerate any cached exports.
 
 ### Other export changes
