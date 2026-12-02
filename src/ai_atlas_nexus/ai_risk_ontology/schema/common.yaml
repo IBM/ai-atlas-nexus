@@ -629,15 +629,6 @@ slots:
     multivalued: true
     inlined: false
     inverse: implementsCapability
-  implementedByIntrinsic:
-    description: >-
-      Indicates that this capability is implemented by a specific LLM intrinsic. This relationship distinguishes the abstract
-      capability (what can be done) from the technical implementation mechanism (how it is done at the model component
-      level).
-    domain: Any
-    range: Any
-    multivalued: true
-    inlined: false
   hasLifecycleStatus:
     slot_uri: adms:status
     range: LifecycleStatus

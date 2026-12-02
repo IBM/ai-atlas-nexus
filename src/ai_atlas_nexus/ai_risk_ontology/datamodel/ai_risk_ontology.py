@@ -24191,7 +24191,7 @@ class AiSystem(BaseAi, Entry):
     hasEuRiskCategory: Optional[EuAiRiskCategory] = Field(default=None, description="""The risk category of an AI system as defined by the EU AI Act.""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem']} })
     hasCapability: Optional[list[str]] = Field(default=None, description="""Indicates the technical capabilities this entry possesses.
 """, json_schema_extra = { "linkml_meta": {'domain': 'AiSystem',
-         'domain_of': ['AiSystem', 'Adapter', 'LLMIntrinsic'],
+         'domain_of': ['AiSystem', 'Adapter'],
          'inverse': 'possessedByAi',
          'slot_uri': 'tech:hasCapability'} })
     isAppliedWithinDomain: Optional[list[str]] = Field(default=None, description="""Specifies the domain an AI system is used within.""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem'], 'slot_uri': 'airo:isAppliedWithinDomain'} })
@@ -24342,7 +24342,7 @@ class AiAgent(AiSystem):
     hasEuRiskCategory: Optional[EuAiRiskCategory] = Field(default=None, description="""The risk category of an AI system as defined by the EU AI Act.""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem']} })
     hasCapability: Optional[list[str]] = Field(default=None, description="""Indicates the technical capabilities this entry possesses.
 """, json_schema_extra = { "linkml_meta": {'domain': 'AiSystem',
-         'domain_of': ['AiSystem', 'Adapter', 'LLMIntrinsic'],
+         'domain_of': ['AiSystem', 'Adapter'],
          'inverse': 'possessedByAi',
          'slot_uri': 'tech:hasCapability'} })
     isAppliedWithinDomain: Optional[list[str]] = Field(default=None, description="""Specifies the domain an AI system is used within.""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem'], 'slot_uri': 'airo:isAppliedWithinDomain'} })
@@ -27043,11 +27043,10 @@ class Adapter(LargeLanguageModel, Entry):
                        'LLMIntrinsic']} })
     adaptsModel: Optional[list[str]] = Field(default=None, description="""The LargeLanguageModel being adapted""", json_schema_extra = { "linkml_meta": {'domain_of': ['Adapter']} })
     implementsCapability: Optional[list[str]] = Field(default=None, description="""Indicates that this adapter implements a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Adapter',
-         'domain_of': ['Adapter', 'LLMIntrinsic'],
+         'domain_of': ['Adapter'],
          'inverse': 'implementedByAdapter'} })
     hasCapability: Optional[list[str]] = Field(default=None, description="""Indicates the technical capabilities this entry possesses.
-""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem', 'Adapter', 'LLMIntrinsic'],
-         'slot_uri': 'tech:hasCapability'} })
+""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem', 'Adapter'], 'slot_uri': 'tech:hasCapability'} })
     requiresCapability: Optional[list[Any]] = Field(default=None, description="""Indicates that this entry requires a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
          'domain_of': ['Entry', 'LargeLanguageModel', 'AiTask', 'Adapter'],
          'inverse': 'requiredByTask'} })
@@ -27147,11 +27146,7 @@ class LLMIntrinsic(Entry):
          'from_schema': 'https://w3id.org/ai-atlas-nexus/ai_intrinsic',
          'slot_usage': {'hasRelatedRisk': {'domain': 'LLMIntrinsic',
                                            'name': 'hasRelatedRisk',
-                                           'range': 'RiskConcept'},
-                        'implementsCapability': {'domain': 'LLMIntrinsic',
-                                                 'inverse': 'implementedByIntrinsic',
-                                                 'name': 'implementsCapability',
-                                                 'range': 'Capability'}}})
+                                           'range': 'RiskConcept'}}})
 
     hasRelatedRisk: Optional[list[str]] = Field(default=None, description="""A relationship where an entity relates to a risk""", json_schema_extra = { "linkml_meta": {'domain': 'LLMIntrinsic',
          'domain_of': ['Term',
@@ -27193,12 +27188,6 @@ class LLMIntrinsic(Entry):
          'domain_of': ['Entry', 'Term', 'Adapter', 'LLMIntrinsic'],
          'slot_uri': 'nexus:isDefinedByVocabulary'} })
     hasAdapter: Optional[list[str]] = Field(default=None, description="""The Adapter for the intrinsic""", json_schema_extra = { "linkml_meta": {'domain': 'LLMIntrinsic', 'domain_of': ['LLMIntrinsic']} })
-    hasCapability: Optional[list[str]] = Field(default=None, description="""Indicates the technical capabilities this entry possesses.
-""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem', 'Adapter', 'LLMIntrinsic'],
-         'slot_uri': 'tech:hasCapability'} })
-    implementsCapability: Optional[list[str]] = Field(default=None, description="""Indicates that this entity implements a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'LLMIntrinsic',
-         'domain_of': ['Adapter', 'LLMIntrinsic'],
-         'inverse': 'implementedByIntrinsic'} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',

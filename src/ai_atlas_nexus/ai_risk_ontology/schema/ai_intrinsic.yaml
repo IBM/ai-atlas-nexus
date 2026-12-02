@@ -65,10 +65,6 @@ classes:
     broad_mappings:
       - ai:Capability
     slot_usage:
-      implementsCapability:
-        domain: LLMIntrinsic
-        range: Capability
-        inverse: implementedByIntrinsic
       hasRelatedRisk:
         domain: LLMIntrinsic
         range: RiskConcept
@@ -78,8 +74,6 @@ classes:
       - hasDocumentation
       - isDefinedByVocabulary
       - hasAdapter
-      - hasCapability
-      - implementsCapability
 
 enums:
   AdapterType:
