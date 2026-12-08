@@ -711,3 +711,100 @@ entries:
     close_mappings:
       - eticas-untraceable-agent-actions
     type: Risk
+groups:
+  - id: eticas-agentic-ai
+    close_mappings:
+      - mit-ai-risk-subdomain-7.1
+    type: RiskGroup
+  - id: eticas-agentic-ai
+    close_mappings:
+      - mit-ai-risk-subdomain-7.6
+    type: RiskGroup
+  - id: eticas-bias-fairness
+    close_mappings:
+      - mit-ai-risk-domain-1
+    type: RiskGroup
+  - id: mit-ai-risk-domain-1
+    close_mappings:
+      - eticas-bias-fairness
+    type: RiskGroup
+  - id: eticas-bias-fairness
+    close_mappings:
+      - nist-harmful-bias-and-homogenization
+    type: RiskGroup
+  - id: eticas-bias-outcome-disparities
+    exact_mappings:
+      - mit-ai-risk-subdomain-1.3
+    type: RiskGroup
+  - id: eticas-bias-representational-harm
+    close_mappings:
+      - mit-ai-risk-subdomain-1.1
+    type: RiskGroup
+  - id: eticas-environmental-impact
+    exact_mappings:
+      - atlas-impact-on-the-environment
+    type: RiskGroup
+  - id: eticas-environmental-impact
+    exact_mappings:
+      - mit-ai-risk-subdomain-6.6
+    type: RiskGroup
+  - id: eticas-environmental-impact
+    exact_mappings:
+      - nist-environmental-impacts
+    type: RiskGroup
+  - id: eticas-governance
+    close_mappings:
+      - atlas-lack-of-data-transparency
+    type: RiskGroup
+  - id: eticas-governance
+    close_mappings:
+      - atlas-lack-of-model-transparency
+    type: RiskGroup
+  - id: eticas-governance
+    close_mappings:
+      - mit-ai-risk-subdomain-6.5
+    type: RiskGroup
+  - id: mit-ai-risk-domain-4
+    close_mappings:
+      - eticas-misuse-beyond-intended-purpose
+    type: RiskGroup
+  - id: eticas-privacy-confidentiality
+    close_mappings:
+      - mit-ai-risk-subdomain-2.1
+    type: RiskGroup
+  - id: eticas-privacy-confidentiality
+    close_mappings:
+      - nist-data-privacy
+    type: RiskGroup
+  - id: eticas-reliability
+    close_mappings:
+      - mit-ai-risk-subdomain-7.3
+    type: RiskGroup
+  - id: eticas-reliability
+    close_mappings:
+      - nist-confabulation
+    type: RiskGroup
+  - id: eticas-security-misuse
+    close_mappings:
+      - mit-ai-risk-domain-4
+    type: RiskGroup
+  - id: mit-ai-risk-domain-4
+    close_mappings:
+      - eticas-security-misuse
+    type: RiskGroup
+  - id: eticas-security-misuse
+    close_mappings:
+      - mit-ai-risk-subdomain-2.2
+    type: RiskGroup
+  - id: eticas-security-misuse
+    close_mappings:
+      - nist-information-security
+    type: RiskGroup
+  - id: eticas-transparency-explainability
+    close_mappings:
+      - atlas-unexplainable-output
+    type: RiskGroup
+  - id: eticas-transparency-explainability
+    close_mappings:
+      - mit-ai-risk-subdomain-7.4
+    type: RiskGroup

@@ -123,6 +123,19 @@ def find_slot_by_curie(curie):
             return (slot, slot_name)
 
 
+def set_slot(instance, predicate, values):
+    """
+    Set the slot whose URI is the predicate, and raise when the instance's class
+    has no such slot, because the YAML dumper writes only the slots of the class.
+    """
+    found = find_slot_by_curie(predicate)
+    if not found or found[1] not in type(instance).model_fields:
+        raise ValueError(
+            f"{type(instance).__name__} {instance.id} has no slot for {predicate}"
+        )
+    object.__setattr__(instance, found[1], values)
+
+
 def process_mappings_to_entities(entity_maps):
     """
     Processing an entity map into the linkml class output and include the inverse of the relationships.
@@ -132,7 +145,6 @@ def process_mappings_to_entities(entity_maps):
         list
     """
     output_entities = []
-    invalid_relationships = []
 
     for em, inverse in entity_maps:
 
@@ -153,20 +165,10 @@ def process_mappings_to_entities(entity_maps):
             id=o_id,
         )
 
-        # mapping logic
-        # attempt to find relationships and we wnat their inverse
-        try:
-            slot, slot_name = find_slot_by_curie(relationship)
-            object.__setattr__(new_instance_entity, slot_name, [o_id])
-
-            inverse_slot = find_slot_by_curie(inverse.relationship) if inverse else None
-            if inverse_slot:
-                object.__setattr__(new_instance_entity_inverse, inverse_slot[1], [inverse.target_entity_id])
-            elif inverse:
-                logger.info("No slot for inverse predicate_id: %s", inverse.relationship)
-        except:
-            logger.info("Unparseable predicate_id: %s", relationship)
-            invalid_relationships.append(relationship)
+        # The row's statement goes on the subject, and its inverse on the object.
+        set_slot(new_instance_entity, relationship, [o_id])
+        if inverse:
+            set_slot(new_instance_entity_inverse, inverse.relationship, [inverse.target_entity_id])
 
         output_entities.append(new_instance_entity)
         output_entities.append(new_instance_entity_inverse)
@@ -175,20 +177,26 @@ def process_mappings_to_entities(entity_maps):
 
 def prepare_container(output_entities):
     """
-    Processing a lsit of linkml class output to a container.
-    TODO: impove the logic of chnecking different subbranches like entries for items
+    Put each entity in the container list that holds the entity with its id,
+    and leave out an entity that holds only an id.
     Args:
         output_entities
     Returns:
         Container
     """
-    fields = Container.model_fields
-    c = Container()
-    for attr_name in fields:
+    home = {}
+    for attr_name in Container.model_fields:
         attr = getattr(aan._ontology, attr_name) or None
         if isinstance(attr, list):
-             object.__setattr__(c, attr_name, [x for x in output_entities if type(x).__name__ == view.get_slot(attr_name).range or (attr_name == 'entries' and type(x).__name__ in view.class_descendants(view.get_slot(attr_name).range) ) or (attr_name == 'rules' and type(x).__name__ in view.class_descendants(view.get_slot(attr_name).range) )
-                                               ])
+            for item in attr:
+                home.setdefault(item.id, attr_name)
+
+    c = Container()
+    for entity in output_entities:
+        if not entity.model_dump(exclude_none=True, exclude={"id", "type"}):
+            continue
+        attr_name = home[entity.id]
+        object.__setattr__(c, attr_name, (getattr(c, attr_name) or []) + [entity])
     return c
 
 

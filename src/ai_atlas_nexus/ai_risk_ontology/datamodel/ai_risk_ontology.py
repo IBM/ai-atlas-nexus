@@ -21162,7 +21162,8 @@ class Term(Entry):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',
@@ -21408,7 +21409,8 @@ class LLMQuestionPolicy(Policy):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     hasRule: Optional[list[str]] = Field(default=None, description="""Specifying applicability or inclusion of a rule within specified context.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Entry', 'LLMQuestionPolicy', 'Rule', 'Requirement'],
          'slot_uri': 'dpv:hasRule'} })
     hasReasonDenial: Optional[str] = Field(default=None, description="""Reason for denial""", json_schema_extra = { "linkml_meta": {'domain_of': ['LLMQuestionPolicy'], 'slot_uri': 'nexus:hasReasonDenial'} })
@@ -22978,7 +22980,8 @@ class Action(RiskControl):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     hasDocumentation: Optional[list[str]] = Field(default=None, description="""Indicates documentation associated with an entity.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Dataset',
                        'Vocabulary',
                        'Taxonomy',
@@ -24212,7 +24215,8 @@ class AiSystem(BaseAi, Entry):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     isProducedBy: Optional[str] = Field(default=None, description="""A relationship to the Organization instance which produces this instance.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BaseAi']} })
     hasModelCard: Optional[list[str]] = Field(default=None, description="""A relationship to model card references.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BaseAi']} })
     hasDocumentation: Optional[list[str]] = Field(default=None, description="""Indicates documentation associated with an entity.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Dataset',
@@ -24363,7 +24367,8 @@ class AiAgent(AiSystem):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     isProducedBy: Optional[str] = Field(default=None, description="""A relationship to the Organization instance which produces this instance.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BaseAi']} })
     hasModelCard: Optional[list[str]] = Field(default=None, description="""A relationship to model card references.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BaseAi']} })
     hasDocumentation: Optional[list[str]] = Field(default=None, description="""Indicates documentation associated with an entity.""", json_schema_extra = { "linkml_meta": {'domain_of': ['Dataset',
@@ -26081,7 +26086,8 @@ class AiEval(Entity):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     bestValue: Optional[str] = Field(default=None, description="""Annotation of the best possible result of the evaluation""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiEval']} })
     hasBenchmarkMetadata: Optional[list[str]] = Field(default=None, description="""A relationship to a Benchmark Metadata Card which contains metadata about the benchmark.""", json_schema_extra = { "linkml_meta": {'domain': 'AiEval', 'domain_of': ['AiEval'], 'inverse': 'describesAiEval'} })
     isComposedOf: Optional[list[str]] = Field(default=None, description="""A relationship indicating that an AI evaluation maybe composed of other AI evaluations (e.g. it's an overall average of other scores).""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem', 'AiEval']} })
@@ -26440,7 +26446,8 @@ class EveryEvalAIResult(AiEvalResult):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     schema_version: Optional[str] = Field(default=None, description="""Version of the evaluation schema""", json_schema_extra = { "linkml_meta": {'domain_of': ['EveryEvalAIResult']} })
     evaluation_id: Optional[str] = Field(default=None, description="""Unique identifier for this evaluation""", json_schema_extra = { "linkml_meta": {'domain_of': ['EveryEvalAIResult']} })
     evaluation_timestamp: Optional[datetime ] = Field(default=None, description="""ISO 8601 timestamp when evaluation was performed""", json_schema_extra = { "linkml_meta": {'domain_of': ['EveryEvalAIResult']} })
@@ -26518,7 +26525,8 @@ class BenchmarkMetadataCard(Entity):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     hasDemographicAnalysis: Optional[list[str]] = Field(default=None, description="""How the benchmark evaluates performance across different demographic groups (e.g., gender, race).""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkMetadataCard']} })
     hasConsiderationPrivacyAndAnonymity: Optional[list[str]] = Field(default=None, description="""How any personal or sensitive data is handled and whether any anonymization techniques are applied.""", json_schema_extra = { "linkml_meta": {'domain_of': ['BenchmarkMetadataCard']} })
     hasLicense: Optional[str] = Field(default=None, description="""Indicates licenses associated with a resource""", json_schema_extra = { "linkml_meta": {'domain_of': ['Dataset',
@@ -26784,7 +26792,8 @@ class Question(AiEval):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     bestValue: Optional[str] = Field(default=None, description="""Annotation of the best possible result of the evaluation""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiEval']} })
     hasBenchmarkMetadata: Optional[list[str]] = Field(default=None, description="""A relationship to a Benchmark Metadata Card which contains metadata about the benchmark.""", json_schema_extra = { "linkml_meta": {'domain': 'AiEval', 'domain_of': ['AiEval'], 'inverse': 'describesAiEval'} })
     isComposedOf: Optional[list[str]] = Field(default=None, description="""A relationship indicating that an AI evaluation maybe composed of other AI evaluations (e.g. it's an overall average of other scores).""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem', 'AiEval']} })
@@ -26872,7 +26881,8 @@ class Questionnaire(AiEval):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     bestValue: Optional[str] = Field(default=None, description="""Annotation of the best possible result of the evaluation""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiEval']} })
     hasBenchmarkMetadata: Optional[list[str]] = Field(default=None, description="""A relationship to a Benchmark Metadata Card which contains metadata about the benchmark.""", json_schema_extra = { "linkml_meta": {'domain': 'AiEval', 'domain_of': ['AiEval'], 'inverse': 'describesAiEval'} })
     isComposedOf: Optional[list[str]] = Field(default=None, description="""A relationship indicating that an AI evaluation maybe composed of other AI evaluations (e.g. it's an overall average of other scores).""", json_schema_extra = { "linkml_meta": {'domain_of': ['AiSystem', 'AiEval']} })
@@ -27040,7 +27050,8 @@ class Adapter(LargeLanguageModel, Entry):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     adaptsModel: Optional[list[str]] = Field(default=None, description="""The LargeLanguageModel being adapted""", json_schema_extra = { "linkml_meta": {'domain_of': ['Adapter']} })
     implementsCapability: Optional[list[str]] = Field(default=None, description="""Indicates that this adapter implements a specific capability""", json_schema_extra = { "linkml_meta": {'domain': 'Adapter',
          'domain_of': ['Adapter', 'LLMIntrinsic'],
@@ -27162,7 +27173,8 @@ class LLMIntrinsic(Entry):
                        'EveryEvalAIResult',
                        'BenchmarkMetadataCard',
                        'Adapter',
-                       'LLMIntrinsic']} })
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     hasRelatedTerm: Optional[list[str]] = Field(default=None, description="""A relationship where an entity relates to a term""", json_schema_extra = { "linkml_meta": {'any_of': [{'range': 'RiskConcept'}, {'range': 'Term'}],
          'domain': 'Any',
          'domain_of': ['LLMIntrinsic']} })
@@ -27309,7 +27321,9 @@ class ControlActivity(Rule):
     """
     An obligation, permission, or prohibition for AI system assurance.
     """
-    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://w3id.org/ai-atlas-nexus/ai_aiuc', 'mixin': True})
+    linkml_meta: ClassVar[LinkMLMeta] = LinkMLMeta({'from_schema': 'https://w3id.org/ai-atlas-nexus/ai_aiuc',
+         'mixin': True,
+         'slot_usage': {'hasRelatedRisk': {'name': 'hasRelatedRisk', 'range': 'Risk'}}})
 
     hasControlApplication: Optional[AIUC1ControlApplicationCategory] = Field(default=None, description="""Which of the AIUC-1 ControlApplicationCategory this control activity (rule) belongs to""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
@@ -27332,6 +27346,17 @@ class ControlActivity(Rule):
     hasTypicalEvidence: Optional[str] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalEvidence'} })
+    hasRelatedRisk: Optional[list[str]] = Field(default=None, description="""A relationship where an entity relates to a risk""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
+         'domain_of': ['Term',
+                       'LLMQuestionPolicy',
+                       'Action',
+                       'AiSystem',
+                       'AiEval',
+                       'EveryEvalAIResult',
+                       'BenchmarkMetadataCard',
+                       'Adapter',
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',
@@ -27434,6 +27459,17 @@ class ControlActivityPermission(ControlActivity, Permission):
     hasTypicalEvidence: Optional[str] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalEvidence'} })
+    hasRelatedRisk: Optional[list[str]] = Field(default=None, description="""A relationship where an entity relates to a risk""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
+         'domain_of': ['Term',
+                       'LLMQuestionPolicy',
+                       'Action',
+                       'AiSystem',
+                       'AiEval',
+                       'EveryEvalAIResult',
+                       'BenchmarkMetadataCard',
+                       'Adapter',
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',
@@ -27536,6 +27572,17 @@ class ControlActivityProhibition(ControlActivity, Prohibition):
     hasTypicalEvidence: Optional[str] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalEvidence'} })
+    hasRelatedRisk: Optional[list[str]] = Field(default=None, description="""A relationship where an entity relates to a risk""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
+         'domain_of': ['Term',
+                       'LLMQuestionPolicy',
+                       'Action',
+                       'AiSystem',
+                       'AiEval',
+                       'EveryEvalAIResult',
+                       'BenchmarkMetadataCard',
+                       'Adapter',
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',
@@ -27638,6 +27685,17 @@ class ControlActivityObligation(ControlActivity, Obligation):
     hasTypicalEvidence: Optional[str] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalEvidence'} })
+    hasRelatedRisk: Optional[list[str]] = Field(default=None, description="""A relationship where an entity relates to a risk""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
+         'domain_of': ['Term',
+                       'LLMQuestionPolicy',
+                       'Action',
+                       'AiSystem',
+                       'AiEval',
+                       'EveryEvalAIResult',
+                       'BenchmarkMetadataCard',
+                       'Adapter',
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',
@@ -27740,6 +27798,17 @@ class ControlActivityRecommendation(ControlActivity, Recommendation):
     hasTypicalEvidence: Optional[str] = Field(default=None, description="""The evidence is usually found here""", json_schema_extra = { "linkml_meta": {'domain': 'ControlActivity',
          'domain_of': ['ControlActivity'],
          'slot_uri': 'nexus:hasTypicalEvidence'} })
+    hasRelatedRisk: Optional[list[str]] = Field(default=None, description="""A relationship where an entity relates to a risk""", json_schema_extra = { "linkml_meta": {'domain': 'Any',
+         'domain_of': ['Term',
+                       'LLMQuestionPolicy',
+                       'Action',
+                       'AiSystem',
+                       'AiEval',
+                       'EveryEvalAIResult',
+                       'BenchmarkMetadataCard',
+                       'Adapter',
+                       'LLMIntrinsic',
+                       'ControlActivity']} })
     isDefinedByTaxonomy: Optional[str] = Field(default=None, description="""A relationship where a concept or a concept group is defined by a taxonomy""", json_schema_extra = { "linkml_meta": {'broad_mappings': ['schema:isPartOf'],
          'domain_of': ['Concept',
                        'Control',
