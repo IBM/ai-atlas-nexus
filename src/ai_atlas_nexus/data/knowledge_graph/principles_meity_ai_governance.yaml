@@ -1,0 +1,103 @@
+documents:
+  - id: doc-meity-india-ai-governance-guidelines
+    name: India AI Governance Guidelines - Enabling Safe and Trusted AI Innovation
+    description: >-
+      Guidelines prepared by a drafting committee constituted by the Ministry of Electronics and Information Technology
+      (MeitY) in July 2025, and released by MeitY under the IndiaAI Mission. The governance framework is presented in
+      four parts: Key Principles, Key Recommendations across six pillars, an Action Plan, and Practical Guidelines. Part
+      1 sets out seven guiding principles or sutras, adapted from the RBI's FREE-AI Committee report for application
+      across sectors and aligned with national priorities.
+    author: Ministry of Electronics and Information Technology (MeitY), Government of India
+    url: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf
+    dateCreated: 2025-11-05
+    hasJurisdiction:
+      - IN
+
+entries:
+  - id: principle-in-meity-ai-governance-trust-is-the-foundation
+    name: Trust is the Foundation (Sutra 1)
+    type: Principle
+    description: >-
+      Without trust, innovation and adoption will stagnate.
+
+      Trust is essential to support innovation, adoption, and progress, as well as risk mitigation. Without trust, the
+      benefits of artificial intelligence will not be realised at scale. Trust must be embedded across the value chain -
+      i.e. in the underlying technology, the organisations building these tools, the institutions responsible for
+      supervision, and the trust that individuals will use these tools responsibly. Therefore, trust is the
+      foundational principle that guides all AI development and deployment in India.
+    hasDocumentation:
+      - doc-meity-india-ai-governance-guidelines
+  - id: principle-in-meity-ai-governance-people-first
+    name: People First (Sutra 2)
+    type: Principle
+    description: >-
+      Human-centric design, human oversight, and human empowerment.
+
+      AI governance frameworks should be human-centric. That means AI systems should be designed and deployed in ways
+      that empower individuals and reflect the value systems of the people for whom the technology is built to serve.
+      From a governance perspective, a people-first approach means that humans should, as far as possible, have final
+      control over AI systems, and human oversight is essential to maintain accountability. A people-first approach also
+      prioritises human capacity development, ethical safeguards, trust and safety.
+    hasDocumentation:
+      - doc-meity-india-ai-governance-guidelines
+  - id: principle-in-meity-ai-governance-innovation-over-restraint
+    name: Innovation over Restraint (Sutra 3)
+    type: Principle
+    description: >-
+      All other things being equal, responsible innovation should be prioritised over cautionary restraint.
+
+      AI-led innovation is a pathway to achieving national goals, such as socio-economic development, global
+      competitiveness, and resilience. Therefore, AI governance frameworks should actively encourage adoption and serve
+      as a catalyst for impactful innovation. That said, innovation should be carried out responsibly and should aim to
+      maximise overall benefit while reducing potential harm. All other things being equal, responsible innovation
+      should be prioritised over cautionary restraint.
+    hasDocumentation:
+      - doc-meity-india-ai-governance-guidelines
+  - id: principle-in-meity-ai-governance-fairness-and-equity
+    name: Fairness and Equity (Sutra 4)
+    type: Principle
+    description: >-
+      Promote inclusive development and avoid discrimination.
+
+      A key goal of India's approach to AI governance is to promote inclusive development. Therefore, AI systems should
+      be designed and tested to ensure that outcomes are fair, unbiased, and do not discriminate against anyone,
+      including those from marginalised communities. AI should be leveraged to promote inclusive development while
+      mitigating risks of exclusion, bias, and discrimination.
+    hasDocumentation:
+      - doc-meity-india-ai-governance-guidelines
+  - id: principle-in-meity-ai-governance-accountability
+    name: Accountability (Sutra 5)
+    type: Principle
+    description: >-
+      Clear allocation of responsibility and enforcement of regulations.
+
+      To ensure that India AI's ecosystem progresses based on trust, AI developers and deployers should remain visible
+      and accountable. Accountability should be clearly assigned based on the function performed, risk of harm, and due
+      diligence conditions imposed. Accountability may be ensured through a variety of policy, technical and market-led
+      mechanisms.
+    hasDocumentation:
+      - doc-meity-india-ai-governance-guidelines
+  - id: principle-in-meity-ai-governance-understandable-by-design
+    name: Understandable by Design (Sutra 6)
+    type: Principle
+    description: >-
+      Provide disclosures and explanations that can be understood by the intended user and regulators.
+
+      Understandability is fundamental to building trust and should be a core design feature, not an afterthought.
+      Though AI systems are probabilistic, they must have clear explanations and disclosures to help users and
+      regulators understand how the system works, what it means for the user, and the likely outcomes intended by the
+      entities deploying them, to the extent technically feasible.
+    hasDocumentation:
+      - doc-meity-india-ai-governance-guidelines
+  - id: principle-in-meity-ai-governance-safety-resilience-and-sustainability
+    name: Safety, Resilience and Sustainability (Sutra 7)
+    type: Principle
+    description: >-
+      Safe, secure, and robust systems that are able to withstand systemic shocks and are environmentally sustainable.
+
+      AI systems should be designed with safeguards to minimise risks of harm and should be robust and resilient. These
+      systems should have capabilities to detect anomalies and provide early warnings to limit harmful outcomes. AI
+      development efforts should be environmentally responsible and resource-efficient, and the adoption of smaller,
+      resource-efficient 'lightweight' models should be encouraged.
+    hasDocumentation:
+      - doc-meity-india-ai-governance-guidelines
