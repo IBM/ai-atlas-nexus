@@ -123,7 +123,6 @@ classes:
       - fine_tuning
       - supported_languages
       - isPartOf
-      - requiresCapability
 
   LargeLanguageModelFamily:
     is_a: Entity
