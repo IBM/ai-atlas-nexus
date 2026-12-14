@@ -2,6 +2,7 @@ import json
 import unittest
 from unittest.mock import Mock, patch
 
+import httpx
 from openai import APIConnectionError, AuthenticationError, NotFoundError
 
 from ai_atlas_nexus.blocks.inference.openai import (
@@ -13,12 +14,22 @@ from ai_atlas_nexus.metadata_base import InferenceEngineType
 
 
 def _make_engine(**attrs) -> OpenAIInferenceEngine:
-    """Return a bare OpenAIInferenceEngine instance with __init__ bypassed."""
+    """Return an OpenAIInferenceEngine instance with __init__ bypassed."""
     with patch.object(OpenAIInferenceEngine, "__init__", lambda self, *a, **kw: None):
         engine = OpenAIInferenceEngine.__new__(OpenAIInferenceEngine)
     for key, value in attrs.items():
         setattr(engine, key, value)
     return engine
+
+
+def _http_request() -> httpx.Request:
+    """Return a real httpx request."""
+    return httpx.Request("GET", "https://api.openai.com/v1/models")
+
+
+def _http_response(status_code: int) -> httpx.Response:
+    """Return an httpx response with a request attached."""
+    return httpx.Response(status_code, request=_http_request())
 
 
 def _mock_response(content, *, prompt=7, completion=3, logprobs=None):
@@ -96,7 +107,9 @@ class TestOpenAIInferenceEngine(unittest.TestCase):
     def test_ping_connection_error(self):
         """ping raises on APIConnectionError."""
         mock_client = Mock()
-        mock_client.models.list.side_effect = APIConnectionError(request=Mock())
+        mock_client.models.list.side_effect = APIConnectionError(
+            request=_http_request()
+        )
         engine = _make_engine(model_name_or_path="gpt-4o", client=mock_client)
         with self.assertRaises(Exception) as ctx:
             engine.ping()
@@ -104,12 +117,9 @@ class TestOpenAIInferenceEngine(unittest.TestCase):
 
     def test_ping_not_found_treated_as_connection_error(self):
         """ping maps NotFoundError (bad base URL) to a connection error."""
-        mock_response = Mock()
-        mock_response.status_code = 404
-        mock_response.headers = {}
         mock_client = Mock()
         mock_client.models.list.side_effect = NotFoundError(
-            message="Not Found", response=mock_response, body={}
+            message="Not Found", response=_http_response(404), body={}
         )
         engine = _make_engine(model_name_or_path="gpt-5-mini", client=mock_client)
         with self.assertRaises(Exception) as ctx:
@@ -118,12 +128,9 @@ class TestOpenAIInferenceEngine(unittest.TestCase):
 
     def test_ping_authentication_error(self):
         """ping raises on AuthenticationError."""
-        mock_response = Mock()
-        mock_response.status_code = 401
-        mock_response.headers = {}
         mock_client = Mock()
         mock_client.models.list.side_effect = AuthenticationError(
-            message="invalid key", response=mock_response, body={}
+            message="invalid key", response=_http_response(401), body={}
         )
         engine = _make_engine(model_name_or_path="gpt-4o", client=mock_client)
         with self.assertRaises(Exception) as ctx:
