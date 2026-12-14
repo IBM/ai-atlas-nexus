@@ -220,13 +220,6 @@ nexus:hasTrainingDataPreprocessing a owl:ObjectProperty ;
     skos:definition "Relationship indicating data preprocessing steps performed on training data sets to ensure high quality training data." ;
     skos:inScheme nexus:ai_system .
 
-nexus:implementedByIntrinsic a owl:ObjectProperty ;
-    rdfs:label "implementedByIntrinsic" ;
-    rdfs:domain linkml:Any ;
-    rdfs:range linkml:Any ;
-    skos:definition "Indicates that this capability is implemented by a specific LLM intrinsic. This relationship distinguishes the abstract capability (what can be done) from the technical implementation mechanism (how it is done at the model component level)." ;
-    skos:inScheme nexus:common .
-
 nexus:isDistributedBy a owl:ObjectProperty ;
     rdfs:label "isDistributedBy" ;
     rdfs:range <http://schema.org/Organization> ;
@@ -28219,9 +28212,6 @@ nexus:Control a owl:Class ;
 nexus:LLMIntrinsic a owl:Class ;
     rdfs:label "LLMIntrinsic" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty tech:hasCapability ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:Vocabulary ;
             owl:onProperty nexus:isDefinedByVocabulary ],
         [ a owl:Restriction ;
@@ -28243,26 +28233,17 @@ nexus:LLMIntrinsic a owl:Class ;
             owl:minCardinality 0 ;
             owl:onProperty nexus:isDefinedByVocabulary ],
         [ a owl:Restriction ;
-            owl:allValuesFrom ai:Capability ;
-            owl:onProperty nexus:implementsCapability ],
-        [ a owl:Restriction ;
             owl:allValuesFrom nexus:Adapter ;
             owl:onProperty nexus:hasAdapter ],
         [ a owl:Restriction ;
             owl:allValuesFrom airo:RiskConcept ;
             owl:onProperty nexus:hasRelatedRisk ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty nexus:implementsCapability ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty nexus:isDefinedByVocabulary ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty airo:hasDocumentation ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom ai:Capability ;
-            owl:onProperty tech:hasCapability ],
         nexus:Entry ;
     skos:broadMatch ai:Capability ;
     skos:definition "A capability that can be invoked through a well-defined API that is reasonably stable and independent of how the LLM intrinsic itself is implemented." ;
