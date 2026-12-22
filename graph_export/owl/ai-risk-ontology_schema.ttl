@@ -26195,6 +26195,7 @@ dcterms:conformsTo a owl:ObjectProperty ;
 skos:narrowMatch a owl:ObjectProperty ;
     rdfs:label "narrow_mappings" ;
     rdfs:range linkml:Any ;
+    owl:inverseOf skos:broadMatch ;
     skos:definition "The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked to, is a narrower concept than the originating concept." ;
     skos:inScheme nexus:common .
 

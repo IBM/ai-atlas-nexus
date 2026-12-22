@@ -23,6 +23,11 @@ _SYMMETRIC = {
     "related_mappings": _SKOS.relatedMatch,
 }
 
+_INVERSE = {
+    "broad_mappings": ("narrow_mappings", _SKOS.broadMatch, _SKOS.narrowMatch),
+    "narrow_mappings": ("broad_mappings", _SKOS.narrowMatch, _SKOS.broadMatch),
+}
+
 
 @pytest.fixture(scope="module")
 def schema():
@@ -42,6 +47,8 @@ def test_mapping_slot_is_symmetric(slot_name, schema, owl_graph):
     assert (_SYMMETRIC[slot_name], rdflib.RDF.type, rdflib.OWL.SymmetricProperty) in owl_graph
 
 
-def test_broad_mappings_is_the_inverse_of_narrow_mappings(schema, owl_graph):
-    assert schema.get_slot("broad_mappings").inverse == "narrow_mappings"
-    assert (_SKOS.broadMatch, rdflib.OWL.inverseOf, _SKOS.narrowMatch) in owl_graph
+@pytest.mark.parametrize("slot_name", sorted(_INVERSE))
+def test_mapping_slot_declares_its_inverse(slot_name, schema, owl_graph):
+    inverse_name, predicate, inverse_predicate = _INVERSE[slot_name]
+    assert schema.get_slot(slot_name).inverse == inverse_name
+    assert (predicate, rdflib.OWL.inverseOf, inverse_predicate) in owl_graph

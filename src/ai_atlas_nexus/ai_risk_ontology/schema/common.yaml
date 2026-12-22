@@ -566,6 +566,7 @@ slots:
     inlined: false
   narrow_mappings:
     slot_uri: skos:narrowMatch
+    inverse: broad_mappings
     description: >-
       The property is used to state a hierarchical mapping link between two concepts, indicating that the concept linked
       to, is a narrower concept than the originating concept.
