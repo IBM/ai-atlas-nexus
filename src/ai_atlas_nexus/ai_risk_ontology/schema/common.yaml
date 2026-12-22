@@ -222,9 +222,6 @@ classes:
       - hasDocumentation
       - hasExternalReference
       - isPartOf
-      - requiredByTask
-      - requiresCapability
-      - implementedByAdapter
       - hasRule
 
   Term:
@@ -461,8 +458,8 @@ slots:
     range: Capability
   requiredByTask:
     description: >-
-      Indicates that this entry is required to perform a specific AI task.
-    domain: Entry
+      Indicates that this capability is required to perform a specific AI task.
+    domain: Capability
     range: Any
     multivalued: true
     inlined: false
