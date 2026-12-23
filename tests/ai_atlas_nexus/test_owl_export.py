@@ -1,14 +1,18 @@
 """Coverage for the ``regenerate_owl_schema`` Makefile flags.
 
-The OWL export needs two non-default ``gen-owl`` flags::
+The OWL export needs three non-default ``gen-owl`` flags::
 
     --no-use-native-uris                external slot_uri / class_uri values become the
                                         RDF subject instead of the nexus: native name
     --default-permissible-value-type    enum permissible values are typed skos:Concept
       http://...skos/core#Concept       instead of owl:Class
+    --skip-vacuous-min-zero-cardinality-axioms
+                                        no owl:minCardinality 0 restriction, which says
+                                        nothing
 
-Without them the published ontology asserts no relationship to AIRO, DPV, schema.org
-or DCMI, and types SKOS concepts as OWL classes.
+Without the first two the published ontology asserts no relationship to AIRO, DPV,
+schema.org or DCMI, and types SKOS concepts as OWL classes. Without the third, a
+transitive slot gets a cardinality restriction, which OWL 2 DL forbids.
 
 Coverage is deliberately two-layered:
 
@@ -126,6 +130,12 @@ class TestMakefileDeclaresOwlFlags:
             "defaults to owl:Class, typing SKOS concepts as OWL classes."
         )
 
+    def test_declares_skip_vacuous_min_zero_cardinality_axioms(self, owl_recipe):
+        assert "--skip-vacuous-min-zero-cardinality-axioms" in owl_recipe, (
+            "regenerate_owl_schema must pass --skip-vacuous-min-zero-cardinality-axioms, "
+            "otherwise a transitive slot gets an owl:minCardinality 0 restriction."
+        )
+
 
 # ---------------------------------------------------------------------------
 # Layer 2 -- the published artifact reflects the flags
@@ -186,4 +196,21 @@ class TestOwlArtifactHonoursFlags:
         assert rdflib.OWL.Class not in types, (
             f"{_MINTED_PERMISSIBLE_VALUE} is typed owl:Class; a permissible value is an "
             "individual, not a class."
+        )
+
+    def test_no_min_zero_cardinality_restriction(self, owl_graph):
+        """--skip-vacuous-min-zero-cardinality-axioms.
+
+        owl:minCardinality 0 holds for every individual, so it says nothing, and OWL 2 DL
+        allows no cardinality restriction on a transitive property.
+        """
+        zeros = [
+            restriction
+            for restriction, value in owl_graph.subject_objects(rdflib.OWL.minCardinality)
+            if value.toPython() == 0
+        ]
+        assert not zeros, (
+            f"The OWL export holds {len(zeros)} owl:minCardinality 0 restrictions. The "
+            "artifact was generated without --skip-vacuous-min-zero-cardinality-axioms; "
+            "regenerate with `make regenerate_owl_schema`."
         )
