@@ -1,0 +1,74 @@
+# curie_map:
+#   mitre-atlas: https://atlas.mitre.org/mitigations/
+#   d3f: http://d3fend.mitre.org/ontologies/d3fend.owl#
+#   semapv: https://w3id.org/semapv/vocab/
+#   skos: http://www.w3.org/2004/02/skos/core#
+#   orcid: https://orcid.org/
+# mapping_set_id: https://github.com/IBM/ai-atlas-nexus/blob/main/src/ai_atlas_nexus/data/mappings/mitre_atlas_mitigations_to_d3fend.sssom.tsv
+# mapping_set_description: >-
+#   MITRE ATLAS mitigations (ATLAS v2026.11, dist/v6/ATLAS-2026.11.yaml in mitre-atlas/atlas-data) to MITRE
+#   D3FEND defensive techniques (D3FEND 1.7.0, d3fend/d3fend-ontology).
+#   Rows with semapv:MappingChaining follow the ATT&CK mitigation that ATLAS cites for the mitigation
+#   and the D3FEND techniques that D3FEND relates to that ATT&CK mitigation; they use skos:relatedMatch,
+#   as D3FEND does. Other rows are curated by hand: skos:narrowMatch where the ATLAS mitigation text
+#   names the method the D3FEND technique describes, skos:relatedMatch otherwise. A mitigation with no
+#   D3FEND counterpart is recorded against sssom:NoTermFound.
+# subject_source_version: '2026.11'
+# object_source_version: 1.7.0
+# license: https://www.apache.org/licenses/LICENSE-2.0.html
+# mapping_date: '2026-12-28'
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	author_id	confidence	comment
+mitre-atlas:AML.M0000	Limit Public Release of Information	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Publication policy. D3FEND has no technique for limiting what an organization publishes.
+mitre-atlas:AML.M0001	Limit Model Artifact Release	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Publication policy for models and data. No D3FEND technique.
+mitre-atlas:AML.M0002	Predictive AI Output Obfuscation	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Changes what a predictive model returns. D3FEND has no model output technique.
+mitre-atlas:AML.M0003	Predictive AI Model Hardening	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Robust training of the model itself. No D3FEND technique.
+mitre-atlas:AML.M0004	Limit AI Service Query Volume and Rate	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			D3FEND has no rate or quota limiting technique. D3-ISVA Inbound Session Volume Analysis only detects inbound volume.
+mitre-atlas:AML.M0005	Control Access to AI Models and Data at Rest	skos:relatedMatch	d3f:AccessPolicyAdministration	Access Policy Administration	semapv:ManualMappingCuration		0.8	D3-APA. ATLAS: establish access controls on model registries and training data. D3-APA: defining and managing access control policies for resources.
+mitre-atlas:AML.M0006	Predictive AI Ensembles	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Model ensembles. No D3FEND technique.
+mitre-atlas:AML.M0007	Sanitize Training Data	skos:narrowMatch	d3f:ContentQuarantine	Content Quarantine	semapv:ManualMappingCuration		0.75	D3-CQ. ATLAS: detect, quarantine, and remove poisoned data. D3-CQ moves content that does not comply with policy to quarantine.
+mitre-atlas:AML.M0007	Sanitize Training Data	skos:relatedMatch	d3f:ContentValidation	Content Validation	semapv:ManualMappingCuration		0.7	D3-CV. ATLAS: screen data samples and metadata for manipulation. D3-CV verifies that content complies with policy.
+mitre-atlas:AML.M0008	Validate AI Model	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Model evaluation against requirements. No D3FEND technique.
+mitre-atlas:AML.M0009	Predictive AI Multi-Sensor Fusion	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Physical sensor redundancy. No D3FEND technique.
+mitre-atlas:AML.M0010	Predictive AI Input Restoration	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Removes adversarial perturbations from model inputs. D3-CNR Content Rebuild works on file structure, not on model inputs.
+mitre-atlas:AML.M0011	Restrict Library Loading	skos:relatedMatch	d3f:SystemCallFiltering	System Call Filtering	semapv:MappingChaining		0.9	D3-SCF. ATLAS cites ATT&CK M1044 for this mitigation; D3FEND relates M1044 to D3-SCF.
+mitre-atlas:AML.M0012	Encrypt Sensitive Information	skos:relatedMatch	d3f:DiskEncryption	Disk Encryption	semapv:MappingChaining		0.9	D3-DENCR. ATLAS cites ATT&CK M1041 for this mitigation; D3FEND relates M1041 to D3-DENCR.
+mitre-atlas:AML.M0012	Encrypt Sensitive Information	skos:relatedMatch	d3f:FileEncryption	File Encryption	semapv:MappingChaining		0.9	D3-FE. ATLAS cites ATT&CK M1041 for this mitigation; D3FEND relates M1041 to D3-FE.
+mitre-atlas:AML.M0012	Encrypt Sensitive Information	skos:relatedMatch	d3f:EncryptedTunnels	Encrypted Tunnels	semapv:MappingChaining		0.9	D3-ET. ATLAS cites ATT&CK M1041 for this mitigation; D3FEND relates M1041 to D3-ET.
+mitre-atlas:AML.M0012	Encrypt Sensitive Information	skos:relatedMatch	d3f:MessageEncryption	Message Encryption	semapv:MappingChaining		0.9	D3-MENCR. ATLAS cites ATT&CK M1041 for this mitigation; D3FEND relates M1041 to D3-MENCR.
+mitre-atlas:AML.M0013	Code Signing	skos:relatedMatch	d3f:ExecutableAllowlisting	Executable Allowlisting	semapv:MappingChaining		0.9	D3-EAL. ATLAS cites ATT&CK M1045 for this mitigation; D3FEND relates M1045 to D3-EAL.
+mitre-atlas:AML.M0013	Code Signing	skos:relatedMatch	d3f:ServiceBinaryVerification	Service Binary Verification	semapv:MappingChaining		0.9	D3-SBV. ATLAS cites ATT&CK M1045 for this mitigation; D3FEND relates M1045 to D3-SBV.
+mitre-atlas:AML.M0013	Code Signing	skos:relatedMatch	d3f:DriverLoadIntegrityChecking	Driver Load Integrity Checking	semapv:MappingChaining		0.9	D3-DLIC. ATLAS cites ATT&CK M1045 for this mitigation; D3FEND relates M1045 to D3-DLIC.
+mitre-atlas:AML.M0014	Verify AI Artifacts	skos:relatedMatch	d3f:ExecutableAllowlisting	Executable Allowlisting	semapv:ManualMappingCuration		0.75	D3-EAL. ATLAS: verify integrity and authenticity of AI artifacts before loading. D3-EAL is defined as using a digital signature to authenticate a file before opening.
+mitre-atlas:AML.M0015	Predictive AI Adversarial Input Detection	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Adversarial example detection for predictive models. No D3FEND technique.
+mitre-atlas:AML.M0016	Vulnerability Scanning	skos:narrowMatch	d3f:FileContentAnalysis	File Content Analysis	semapv:ManualMappingCuration		0.8	D3-FCOA. ATLAS: scan model files such as pickle for unsafe calls. D3-FCOA statically analyzes file content with pattern matching.
+mitre-atlas:AML.M0016	Vulnerability Scanning	skos:relatedMatch	d3f:AssetVulnerabilityEnumeration	Asset Vulnerability Enumeration	semapv:ManualMappingCuration		0.7	D3-AVE. ATLAS: find and remediate exploitable software vulnerabilities. D3-AVE records known vulnerabilities against inventory items.
+mitre-atlas:AML.M0017	AI Model Distribution Methods	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Deployment choice between edge and cloud. No D3FEND technique.
+mitre-atlas:AML.M0018	User Training	skos:relatedMatch	sssom:NoTermFound		semapv:MappingChaining			ATLAS cites ATT&CK M1017; D3FEND marks M1017 as outside its scope.
+mitre-atlas:AML.M0019	Control Access to AI Models and Data in Production	skos:narrowMatch	d3f:AgentAuthentication	Agent Authentication	semapv:ManualMappingCuration		0.8	D3-AA. ATLAS: require users to verify their identities and require authentication for API endpoints. D3-AA verifies the identities of agents; it is the parent of the token, password and certificate techniques.
+mitre-atlas:AML.M0020	Generative AI Guardrails	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Guardrails that check prompts, context and model outputs. D3-CF Content Filtering is the nearest technique but works on input files, not model prompts or outputs.
+mitre-atlas:AML.M0021	Generative AI Guidelines	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Instructions given to the model. No D3FEND technique.
+mitre-atlas:AML.M0022	Generative AI Model Alignment	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Model training toward desired behavior. No D3FEND technique.
+mitre-atlas:AML.M0023	Maintain an AI Bill of Materials	skos:narrowMatch	d3f:SoftwareInventory	Software Inventory	semapv:ManualMappingCuration		0.8	D3-SWI. ATLAS: the AI BOM lists software packages, runtimes and container images. D3-SWI records software items.
+mitre-atlas:AML.M0023	Maintain an AI Bill of Materials	skos:narrowMatch	d3f:DataInventory	Data Inventory	semapv:ManualMappingCuration		0.8	D3-DI. ATLAS: the AI BOM lists datasets. D3-DI records data schemas, formats and locations.
+mitre-atlas:AML.M0024	AI Telemetry Logging and Monitoring	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			AI telemetry logging and monitoring. D3FEND has no log collection technique, and D3-RAPA Resource Access Pattern Analysis covers only part of the monitoring.
+mitre-atlas:AML.M0025	Maintain AI Dataset Provenance	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Source and change history of datasets. D3-DI Data Inventory records datasets but not their history.
+mitre-atlas:AML.M0026	Manage AI Agent Service Access	skos:relatedMatch	d3f:UserAccountPermissions	User Account Permissions	semapv:ManualMappingCuration		0.7	D3-UAP. ATLAS: limit service agents to authorized workflows and least privilege. D3-UAP restricts an account's access to resources.
+mitre-atlas:AML.M0027	Manage User-Delegated AI Agent Access	skos:relatedMatch	d3f:UserAccountPermissions	User Account Permissions	semapv:ManualMappingCuration		0.7	D3-UAP. ATLAS: user-delegated agents get only the permissions their task needs. D3-UAP restricts an account's access to resources.
+mitre-atlas:AML.M0028	Enforce Access Controls for AI Agent Tools	skos:relatedMatch	d3f:AccessMediation	Access Mediation	semapv:ManualMappingCuration		0.75	D3-AMED. ATLAS: enforce tool access control outside the model, at the tool, MCP server or gateway. D3-AMED grants or denies specific requests for resources.
+mitre-atlas:AML.M0029	Human In-the-Loop for AI Agent Actions	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Human approval of agent actions. No D3FEND technique.
+mitre-atlas:AML.M0030	Restrict AI Agent Tool Invocation on Untrusted Data	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Limits tool calls when untrusted data is in context. No D3FEND technique.
+mitre-atlas:AML.M0031	Memory Hardening	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Controls how agent memory is written and read. No D3FEND technique.
+mitre-atlas:AML.M0032	Segmentation of AI Agent Components	skos:narrowMatch	d3f:ExecutionIsolation	Execution Isolation	semapv:ManualMappingCuration		0.85	D3-EI. ATLAS: isolate code execution in containers or virtual machines and restrict filesystem access. D3-EI keeps processes from non-essential resources.
+mitre-atlas:AML.M0032	Segmentation of AI Agent Components	skos:narrowMatch	d3f:NetworkIsolation	Network Isolation	semapv:ManualMappingCuration		0.85	D3-NI. ATLAS: restrict network access of agent components. D3-NI keeps hosts from non-essential network resources.
+mitre-atlas:AML.M0033	Input and Output Validation for AI Agent Components	skos:relatedMatch	d3f:ContentValidation	Content Validation	semapv:ManualMappingCuration		0.7	D3-CV. ATLAS: validate formats, schemas and allowed values of tool inputs and outputs. D3-CV verifies that content complies with policy.
+mitre-atlas:AML.M0034	Deepfake Detection	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Detection of generated media. No D3FEND technique.
+mitre-atlas:AML.M0035	AI Red Team	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Red team program. No D3FEND technique.
+mitre-atlas:AML.M0036	Limit AI Workload Resource Consumption	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			D3FEND has no technique for bounding compute, tokens or tool calls per request.
+mitre-atlas:AML.M0037	AI Agent Authority Expansion Controls	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Limits authority an agent gains at run time. No D3FEND technique.
+mitre-atlas:AML.M0038	AI Agent Scope Drift Detection	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Checks agent plans against the authorized objective. No D3FEND technique.
+mitre-atlas:AML.M0039	AI Honeypots	skos:narrowMatch	d3f:DecoyUserCredential	Decoy User Credential	semapv:ManualMappingCuration		0.85	D3-DUC. ATLAS names decoy credentials. D3-DUC is a credential created to deceive an adversary.
+mitre-atlas:AML.M0039	AI Honeypots	skos:narrowMatch	d3f:DecoyNetworkResource	Decoy Network Resource	semapv:ManualMappingCuration		0.8	D3-DNR. ATLAS names decoy AI services. D3-DNR deploys a network resource to deceive an adversary.
+mitre-atlas:AML.M0040	Adaptive AI Response Degradation	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Degrades model responses when extraction is suspected. No D3FEND technique.
+mitre-atlas:AML.M0041	Privacy-Preserving AI Training and Inference	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Privacy methods in training and inference. No D3FEND technique.
+mitre-atlas:AML.M0042	Threat Intelligence Program	skos:relatedMatch	sssom:NoTermFound		semapv:MappingChaining			ATLAS cites ATT&CK M1019; D3FEND marks M1019 as outside its scope.
+mitre-atlas:AML.M0043	AI Agent External Resource Lifecycle Management	skos:relatedMatch	sssom:NoTermFound		semapv:ManualMappingCuration			Lifecycle management of resources that agents create. D3-AI Asset Inventory records assets but not their lifecycle.

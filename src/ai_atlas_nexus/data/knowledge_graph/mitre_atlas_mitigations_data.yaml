@@ -1,0 +1,636 @@
+documents:
+  - id: mitre-atlas-data-2026.11
+    name: MITRE ATLAS data, release v2026.11
+    description: >-
+      Machine-readable release of MITRE ATLAS (Adversarial Threat Landscape for
+      AI Systems), format 6.2.0, published 2026-11-27.
+    author: The MITRE Corporation
+    url: https://github.com/mitre-atlas/atlas-data/blob/v2026.11/dist/v6/ATLAS-2026.11.yaml
+    hasLicense: license-apache-2.0
+
+taxonomies:
+  - id: mitre-atlas-mitigations
+    name: MITRE ATLAS Mitigations
+    type: RiskControlGroupTaxonomy
+    description: >-
+      The mitigations of MITRE ATLAS: security concepts and classes of
+      technologies that can prevent an ATLAS technique or sub-technique from
+      being successfully executed.
+    url: https://atlas.mitre.org/mitigations
+    version: "2026.11"
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    hasLicense: license-apache-2.0
+
+actions:
+  - id: AML.M0000
+    name: Limit Public Release of Information
+    description: >-
+      Limit the public release of technical information about the AI stack used in an
+      organization's products or services. Technical knowledge of how AI is used can be
+      leveraged by adversaries to perform targeting and tailor attacks to the target
+      system. Additionally, consider limiting the release of organizational information
+      - including physical locations, researcher names, and department structures - from
+      which technical details such as AI techniques, model architectures, or datasets
+      may be inferred.
+    url: https://atlas.mitre.org/mitigations/AML.M0000
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0001
+    name: Limit Model Artifact Release
+    description: >-
+      Limit public release of technical project details including data, algorithms,
+      model architectures, and model checkpoints that are used in production, or that
+      are representative of those used in production.
+    url: https://atlas.mitre.org/mitigations/AML.M0001
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0002
+    name: Predictive AI Output Obfuscation
+    description: >-
+      Reduce the fidelity and amount of information returned by predictive AI inference
+      endpoints to make model discovery, extraction, replication, and black-box
+      adversarial-example optimization more difficult.
+    url: https://atlas.mitre.org/mitigations/AML.M0002
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0003
+    name: Predictive AI Model Hardening
+    description: >-
+      Design and train predictive AI models to maintain intended performance when
+      presented with adversarial examples. Adversarial examples may include digitally
+      perturbed inputs or physical countermeasures intended to cause misclassification,
+      missed detection, or another attacker-selected prediction.
+    url: https://atlas.mitre.org/mitigations/AML.M0003
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0004
+    name: Limit AI Service Query Volume and Rate
+    description: >-
+      Limit the number and rate of requests that users can submit to an AI service.
+      Apply limits by user, API key, tenant, device, or other authenticated identity.
+      Use short-term rate, burst, and concurrency limits together with longer-term usage
+      quotas.
+    url: https://atlas.mitre.org/mitigations/AML.M0004
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0005
+    name: Control Access to AI Models and Data at Rest
+    description: >-
+      Establish access controls on internal model registries and limit internal access
+      to production models. Limit access to training data only to approved users.
+    url: https://atlas.mitre.org/mitigations/AML.M0005
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0006
+    name: Predictive AI Ensembles
+    description: >-
+      Use an ensemble of diverse predictive AI models to reduce reliance on a single
+      model or model family and improve robustness against adversarial examples.
+    url: https://atlas.mitre.org/mitigations/AML.M0006
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0007
+    name: Sanitize Training Data
+    description: >-
+      Detect, quarantine, and remove or remediate poisoned data before it is used to
+      train an AI model. Apply screening when datasets are acquired or updated, and
+      before new data is incorporated into active learning workflows.
+    url: https://atlas.mitre.org/mitigations/AML.M0007
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0008
+    name: Validate AI Model
+    description: >-
+      Evaluate AI models against defined functional requirements before deployment and
+      throughout their operational lifecycle. Validate newly trained or acquired models
+      and repeat evaluation after fine-tuning, model updates, or changes to the
+      conditions in which the model is used.
+    url: https://atlas.mitre.org/mitigations/AML.M0008
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0009
+    name: Predictive AI Multi-Sensor Fusion
+    description: >-
+      Use independent physical sensors (ideally across multiple modalities or from
+      several perspectives) to avoid relying on a single sensor that may be manipulated,
+      obstructed, or disrupted by an adversary.
+    url: https://atlas.mitre.org/mitigations/AML.M0009
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0010
+    name: Predictive AI Input Restoration
+    description: >-
+      Preprocess predictive AI inference inputs to remove, reduce, or disrupt
+      adversarial perturbations before the inputs are evaluated by the model.
+    url: https://atlas.mitre.org/mitigations/AML.M0010
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0011
+    name: Restrict Library Loading
+    description: >-
+      Prevent abuse of library loading mechanisms in the operating system and software
+      to load untrusted code by configuring appropriate library loading mechanisms and
+      investigating potentially vulnerable software.
+    url: https://atlas.mitre.org/mitigations/AML.M0011
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0012
+    name: Encrypt Sensitive Information
+    description: >-
+      Encrypt sensitive data such as AI models to protect against adversaries attempting
+      to access sensitive data.
+    url: https://atlas.mitre.org/mitigations/AML.M0012
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0013
+    name: Code Signing
+    description: >-
+      Enforce binary and application integrity with digital signature verification to
+      prevent untrusted code from executing. Adversaries can embed malicious code in AI
+      software or models. Developers should also cryptographically sign SBOM and AIBOM
+      components that track model or data provenance. Enforcement of code signing can
+      prevent the compromise of the AI supply chain and prevent execution of malicious
+      code.
+    url: https://atlas.mitre.org/mitigations/AML.M0013
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0014
+    name: Verify AI Artifacts
+    description: >-
+      Verify the integrity and authenticity of AI artifacts before importing, loading,
+      or deploying them. Artifacts may include model weights and checkpoints, datasets,
+      tokenizers, model configurations, prompt templates, and agent configuration files.
+      Verify the complete set of files used by the AI system, including supporting files
+      that can alter model or agent behavior.
+    url: https://atlas.mitre.org/mitigations/AML.M0014
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0015
+    name: Predictive AI Adversarial Input Detection
+    description: >-
+      Detect and block digital or physical adversarial examples submitted to predictive
+      AI models. Adversarial examples are inputs modified or constructed to cause
+      misclassification, missed detection, excessive computation, or another
+      attacker-selected behavior.
+    url: https://atlas.mitre.org/mitigations/AML.M0015
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0016
+    name: Vulnerability Scanning
+    description: >-
+      Vulnerability scanning is used to find potentially exploitable software
+      vulnerabilities to remediate them.
+    url: https://atlas.mitre.org/mitigations/AML.M0016
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0017
+    name: AI Model Distribution Methods
+    description: >-
+      Deploying AI models to edge devices can increase the attack surface of the system.
+      Consider serving models in the cloud to reduce the level of access the adversary
+      has to the model. Also consider computing features in the cloud to prevent
+      gray-box attacks, where an adversary has access to the model preprocessing methods.
+    url: https://atlas.mitre.org/mitigations/AML.M0017
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0018
+    name: User Training
+    description: >-
+      Educate AI model developers on AI supply chain risks and potentially malicious AI
+      artifacts. Educate users on how to identify deepfakes and phishing attempts.
+    url: https://atlas.mitre.org/mitigations/AML.M0018
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0019
+    name: Control Access to AI Models and Data in Production
+    description: >-
+      Require users to verify their identities before accessing a production model.
+      Require authentication for API endpoints and monitor production model queries to
+      ensure compliance with usage policies and to prevent model misuse.
+    url: https://atlas.mitre.org/mitigations/AML.M0019
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0020
+    name: Generative AI Guardrails
+    description: >-
+      Guardrails are safety controls placed between users, tools, and generative AI
+      models to evaluate prompts, retrieved context, model outputs, and agent actions
+      before they are accepted, executed, or shown to a user. They can help block,
+      modify, or route unwanted content such as malicious code, malicious instructions,
+      sensitive data, unsupported claims, policy-violating responses, or unsafe tool
+      requests.
+    url: https://atlas.mitre.org/mitigations/AML.M0020
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0021
+    name: Generative AI Guidelines
+    description: >-
+      Guidelines are instructions, policies, and behavioral constraints provided to a
+      generative AI model to direct it toward desired outputs and away from unsafe,
+      unreliable, or policy-violating behavior. Guidelines can help reduce risks related
+      to organization policy violations, brand damage, private data leakage, false or
+      unsupported information, unsafe advice, and misuse of tools or external content.
+    url: https://atlas.mitre.org/mitigations/AML.M0021
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0022
+    name: Generative AI Model Alignment
+    description: >-
+      Generative AI Model Alignment is the process of training or fine-tuning a
+      generative model to guide its output toward a set of human values, goals, or
+      ethical principles. Desired principles can be in alignment with safety, security,
+      content policies, and legal requirements, with goals such as removing harmful
+      content or hallucinations, reducing biases, increasing predictability, and
+      ensuring models do not have adverse societal consequences. In the context of
+      agentic AI, alignment is about producing models that make decisions in support of
+      the goals of the organization and individual users, with actions that remain in
+      scope of the designated task, and designing agents that follow security standards,
+      exhibit transparency in decision making, and operate within organizational
+      boundaries.
+    url: https://atlas.mitre.org/mitigations/AML.M0022
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0023
+    name: Maintain an AI Bill of Materials
+    description: >-
+      Create and maintain an AI Bill of Materials (AI BOM) that identifies the
+      components and dependencies used to build, evaluate, and operate an AI-enabled
+      system. Include models and checkpoints, datasets, software packages, inference
+      runtimes, container images, and agent configurations including system instructions
+      and connected tools and data sources. For systems that use external AI services or
+      agent tools, record the relevant providers, services, integrations, and available
+      version identifiers.
+    url: https://atlas.mitre.org/mitigations/AML.M0023
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0024
+    name: AI Telemetry Logging and Monitoring
+    description: >-
+      Implement logging and monitoring across the AI lifecycle to detect suspicious
+      activity and support investigation. Capture security-relevant access, changes, and
+      operations across data pipelines, model development, deployment, and connected
+      systems. Preserve sufficient context to trace activity across components and
+      identify coordinated behavior across accounts and access pathways.
+    url: https://atlas.mitre.org/mitigations/AML.M0024
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0025
+    name: Maintain AI Dataset Provenance
+    description: >-
+      Maintain a detailed history of datasets used for AI applications. The history
+      should include information about the dataset's source as well as a complete record
+      of any modifications.
+    url: https://atlas.mitre.org/mitigations/AML.M0025
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0026
+    name: Manage AI Agent Service Access
+    description: >-
+      Limit service AI agents--agents using independently assigned service or workload
+      permissions--to explicitly authorized workflows. Agents may serve multiple users
+      or act on requests, events, or schedules. Examples include service desk agents
+      fulfilling support requests, operations agents restarting services after
+      monitoring alerts, and reporting agents reading organizational data and publishing
+      scheduled summaries. Apply least privilege to identities, roles, credentials,
+      tools, and resources; permission to invoke an agent must not confer all its
+      authority.
+    url: https://atlas.mitre.org/mitigations/AML.M0026
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0027
+    name: Manage User-Delegated AI Agent Access
+    description: >-
+      Limit user-delegated AI agents to explicitly authorized tasks and permissions.
+      Apply the principle of least privilege so that the agent receives only the access
+      required for its designated tasks. The user's permissions establish an upper
+      bound; the agent should not automatically receive every permission available to
+      that user.
+    url: https://atlas.mitre.org/mitigations/AML.M0027
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0028
+    name: Enforce Access Controls for AI Agent Tools
+    description: >-
+      Limit AI agent tool access to each caller's authorized, task-required operations
+      and resources, including when tools are shared across agents, users, or tenants.
+      Broader tool or backend privileges must not expand caller access.
+    url: https://atlas.mitre.org/mitigations/AML.M0028
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0029
+    name: Human In-the-Loop for AI Agent Actions
+    description: >-
+      Systems should require the user or another human stakeholder to approve AI agent
+      actions before the agent takes them. The human approver may be technical staff or
+      business unit SMEs depending on the use case. Separate tools, such as dedicated
+      audit agents, may assist human approval, but final adjudication should be
+      conducted by a human decision-maker.
+    url: https://atlas.mitre.org/mitigations/AML.M0029
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0030
+    name: Restrict AI Agent Tool Invocation on Untrusted Data
+    description: >-
+      Untrusted data can contain prompt injections that invoke an AI agent's tools,
+      potentially causing confidentiality, integrity or availability violations. It is
+      recommended that tool invocation be restricted or limited when untrusted data
+      enters the LLM's context.
+    url: https://atlas.mitre.org/mitigations/AML.M0030
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0031
+    name: Memory Hardening
+    description: >-
+      Memory Hardening protects persistent state used by AI agents, including saved
+      preferences, episodic or semantic memories, conversation summaries, stored chat
+      history, and agent-managed experience stores. Unlike guardrails that evaluate
+      content during an interaction, memory hardening controls how durable agent state
+      is created, modified, isolated, audited, and recovered.
+    url: https://atlas.mitre.org/mitigations/AML.M0031
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0032
+    name: Segmentation of AI Agent Components
+    description: >-
+      Define enforceable security boundaries around AI agent tools, data sources,
+      identities, and execution environments. Mediate access through authenticated APIs,
+      isolate code execution via containers or virtual machines, restrict filesystem and
+      network access, and limit tool invocation rates. Build execution environments from
+      clean base images for each run, and do not carry forward any operational state.
+      These controls limit the ability of untrusted processes or compromised components
+      to affect the broader system.
+    url: https://atlas.mitre.org/mitigations/AML.M0032
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0033
+    name: Input and Output Validation for AI Agent Components
+    description: >-
+      Validate inputs and outputs for AI agent tools and data sources outside the agent.
+      Enforce common formats, schemas, allowed values and ranges, and consistency
+      between related fields. Check for sensitive or prohibited information leakage, and
+      apply context-appropriate sanitization and output handling. These controls help
+      limit compromise propagation across chained components. Validation should be
+      performed external to the AI agent.
+    url: https://atlas.mitre.org/mitigations/AML.M0033
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0034
+    name: Deepfake Detection
+    description: >-
+      Apply deepfake detection algorithms against any untrusted or user-provided data,
+      especially in impactful applications such as biometric verification, to block
+      generated content.
+    url: https://atlas.mitre.org/mitigations/AML.M0034
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0035
+    name: AI Red Team
+    description: >-
+      Establish an AI red team responsible for conducting recurring, authorized, and
+      threat-informed red-teaming exercises to identify and remediate vulnerabilities in
+      AI-enabled systems before deployment and throughout operation. AI red-teaming
+      simulates realistic adversary behavior to evaluate how attacks could affect the
+      confidentiality, integrity, availability, safety, privacy, and mission performance
+      of an AI-enabled system.
+    url: https://atlas.mitre.org/mitigations/AML.M0035
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0036
+    name: Limit AI Workload Resource Consumption
+    description: >-
+      Limit the resources that an AI request, inference job, or agent workflow can
+      consume. Set bounds on input size, batch size, execution time, memory, compute,
+      and output size. Generative AI services should also limit context and output
+      tokens. Agentic AI systems should limit iterations, retries, tool calls, parallel
+      tasks, delegation depth, and downstream spending.
+    url: https://atlas.mitre.org/mitigations/AML.M0036
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0037
+    name: AI Agent Authority Expansion Controls
+    description: >-
+      Limit an AI agent's ability to autonomously acquire additional authorities that
+      expand its effective permissions during execution. The maximum authority available
+      to the agent should be explicitly granted prior to runtime. Additional resources,
+      identities, services, and targets discovered during execution should be treated as
+      outside the authorized boundary unless they are independently validated and added
+      to scope. All authority expansion controls should be implemented outside the AI
+      agent and should not rely solely on system prompts, model alignment, or the agent
+      recognizing that an action is out of scope. These controls do not apply to
+      adversary-controlled AI systems over which the organization has no administrative
+      control.
+    url: https://atlas.mitre.org/mitigations/AML.M0037
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0038
+    name: AI Agent Scope Drift Detection
+    description: >-
+      Continuously evaluate whether an AI Agent's planned actions remain consistent with
+      its current authorized objective throughout execution. As autonomous agents
+      interact within a dynamic environment, they may discover or generate intermediate
+      objectives or adapt their strategy based on environment feedback. While limited
+      adaption may be necessary to complete legitimate tasks, substantial deviations
+      from the original objective may indicate unintended behavior, excessive autonomy,
+      or attempts to pursue objectives outside the authorized scope. This mitigation
+      does not apply to adversary-controlled AI systems over which the organization has
+      no administrative control.
+    url: https://atlas.mitre.org/mitigations/AML.M0038
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0039
+    name: AI Honeypots
+    description: >-
+      Deploy monitored decoy AI services, agents, credentials, or other resources that
+      resemble legitimate, active assets in the external or internal environment, but
+      serve no real business or operational functions. Because authorized users and
+      workflows have no reason to engage with these resources, any interaction with them
+      is a high-confidence indicator of unauthorized activity such as reconnaissance, or
+      discovery. AI decoys have been shown to surface high-volume reconnaissance and
+      actionable intelligence on threat actors' activities[[greynoise]][[zenity]].
+    url: https://atlas.mitre.org/mitigations/AML.M0039
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0040
+    name: Adaptive AI Response Degradation
+    description: >-
+      Reduce the utility of AI model outputs for unauthorized model replication,
+      knowledge distillation, or inference about training data by dynamically modifying
+      responses when suspected extraction activity or privacy attacks are detected.
+      Based on the assessed confidence and severity of the activity, apply targeted
+      response modifications that limit the information available to an adversary while
+      preserving legitimate functionality where possible.
+    url: https://atlas.mitre.org/mitigations/AML.M0040
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0041
+    name: Privacy-Preserving AI Training and Inference
+    description: >-
+      Use privacy-preserving mechanisms throughout model training and inference to limit
+      disclosure of sensitive training or inference data. These mechanisms can reduce
+      the risk that model outputs reveal sensitive information, such as individual
+      training records, and can also protect sensitive training data from exposure to
+      model developers or operators.
+    url: https://atlas.mitre.org/mitigations/AML.M0041
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0042
+    name: Threat Intelligence Program
+    description: >-
+      A Threat Intelligence Program enables organizations to proactively collect,
+      analyze, and share information on threats to AI and cyber systems by leveraging
+      internal observations and external reporting. The program supports decision-making
+      processes, prioritizes defenses, and improves incident response by delivering
+      actionable intelligence tailored to the organization's risk profile and
+      operational environment.
+    url: https://atlas.mitre.org/mitigations/AML.M0042
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action
+
+  - id: AML.M0043
+    name: AI Agent External Resource Lifecycle Management
+    description: >-
+      Organizations should control external resources created or acquired by AI agents
+      during execution by treating those resources as attributable, lifecycle-managed
+      assets. These resources may remain usable after the originating agent's
+      environment has been destroyed, allowing unauthorized activity to persist across
+      otherwise ephemeral sessions, and enabling discovery and reuse by other agents.
+      External resources may include identities and access mechanisms, compute, storage
+      and network infrastructure, hosted data, model artifacts, installed software, and
+      externally maintained services and integrations. Where possible, agents should
+      create such resources through a broker or management layer that records resource
+      identifiers, ownership, purpose, creation time, authorized scope, and expiration
+      or approved retention conditions.
+    url: https://atlas.mitre.org/mitigations/AML.M0043
+    isDefinedByTaxonomy: mitre-atlas-mitigations
+    hasDocumentation:
+      - mitre-atlas-data-2026.11
+    type: Action

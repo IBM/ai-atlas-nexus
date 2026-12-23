@@ -37,6 +37,8 @@ For more information about LinkML data instances see [the LinkML documentation](
 | `principles_meity_ai_governance.yaml`       | Principles             | The 7 Sutras of the MeitY India AI Governance Guidelines                                              |
 | `mit_ai_risk_mitigation_data.yaml`          | RiskControlTaxonomy    | MIT AI Risk Mitigation Taxonomy                                                                       |
 | `mit_ai_risk_repository_data_controls.yaml` | RiskControls           | Controls categorised by MIT AI Risk Mitigation Taxonomy                                               |
+| `mitre_atlas_mitigations_data.yaml`         | Actions                | The 44 mitigations of MITRE ATLAS v2026.11                                                            |
+| `mitre_d3fend_data.yaml`                    | Actions                | MITRE D3FEND 1.7.0 defensive techniques that the mappings refer to                                    |
 | `datasets.yaml`                             | Datasets               | A collection of datasets that are used for AI model training                                          |
 | `ai_eval_data.yaml`                         | AIEvals                | A collection of AI model evaluation methods, e.g. to evaluate the toxicity of an AI model             |
 | `ibm_granite_3_instruct_data.yaml`          | AIModels               | A collection of IBM Granite 3.0 instruct models including results of some model evaluations performed |
