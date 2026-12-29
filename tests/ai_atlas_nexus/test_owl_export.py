@@ -27,6 +27,7 @@ the Makefile says.
 import re
 from pathlib import Path
 
+import pyoxigraph
 import pytest
 import rdflib
 
@@ -100,6 +101,12 @@ def owl_graph():
     graph = rdflib.Graph()
     graph.parse(_OWL_TTL, format="ttl")
     return graph
+
+
+def test_owl_artifact_is_valid_turtle():
+    """rdflib accepts a malformed address, so read the file with a strict parser too."""
+    with _OWL_TTL.open("rb") as ttl:
+        assert list(pyoxigraph.parse(ttl, format=pyoxigraph.RdfFormat.TURTLE))
 
 
 # ---------------------------------------------------------------------------

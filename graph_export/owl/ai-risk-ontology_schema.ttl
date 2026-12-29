@@ -520,7 +520,7 @@ nexus:evaluatesCapability a owl:ObjectProperty ;
     skos:definition "Indicates that this benchmark evaluates a specific capability" ;
     skos:inScheme nexus:ai_capability .
 
-<https://w3id.org/dpv#SupraNationalUnion#International> a skos:Concept ;
+nexus:International a skos:Concept ;
     rdfs:label "International" ;
     dcterms:isPartOf dpv:SupraNationalUnion ;
     skos:altLabel "INTERNATIONAL",
@@ -29240,7 +29240,7 @@ dpv:SupraNationalUnion a owl:Class ;
     rdfs:seeAlso <https://w3id.org/dpv/loc> ;
     skos:definition "Supra-national or intergovernmental jurisdiction, from the DPV Location vocabulary (https://w3id.org/dpv/loc). Values are members of dpv:SupraNationalUnion (e.g. EU, EEA), plus International." ;
     skos:inScheme nexus:jurisdictions ;
-    linkml:permissible_values <https://w3id.org/dpv#SupraNationalUnion#International>,
+    linkml:permissible_values nexus:International,
         dpv_loc:EEA,
         dpv_loc:EEA30,
         dpv_loc:EEA31,

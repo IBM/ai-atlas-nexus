@@ -55,6 +55,7 @@ ENUMS = {
 EXTRA_VALUES = {
     "SupraNationalJurisdiction": {
         "International": {
+            "meaning": "nexus:International",
             "description": "Explicitly global scope not attributable to any single "
             "country or recognised regional body.",
             "aliases": ["INTERNATIONAL", "international"],

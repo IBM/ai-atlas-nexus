@@ -796,6 +796,7 @@ enums:
         meaning: dpv_loc:EU28
         description: EU 28 Member States
       International:
+        meaning: nexus:International
         description: Explicitly global scope not attributable to any single country or recognised regional body.
         aliases:
           - INTERNATIONAL
