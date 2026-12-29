@@ -414,6 +414,7 @@ slots:
     range: License
     description: Indicates licenses associated with a resource
   isComposedOf:
+    range: Entity
     multivalued: true
     inlined: false
     description: Relationship indicating the some entity is composed of other entities (including some of the same type).
@@ -447,9 +448,11 @@ slots:
       was generated.
   isPartOf:
     slot_uri: schema:isPartOf
+    range: Entity
     description: A relationship where an entity is part of another entity
   hasPart:
     slot_uri: skos:member
+    range: Entity
     description: A relationship where an entity has another entity
     multivalued: true
   hasCapability:

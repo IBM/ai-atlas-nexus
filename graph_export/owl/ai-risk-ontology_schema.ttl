@@ -28401,8 +28401,9 @@ nexus:hasTasks a owl:DatatypeProperty ;
     skos:definition "The tasks or evaluations the benchmark is intended to assess." ;
     skos:inScheme nexus:ai_eval .
 
-nexus:isComposedOf a owl:DatatypeProperty ;
+nexus:isComposedOf a owl:ObjectProperty ;
     rdfs:label "isComposedOf" ;
+    rdfs:range <http://schema.org/Thing> ;
     skos:definition "Relationship indicating the some entity is composed of other entities (including some of the same type)." ;
     skos:inScheme nexus:common .
 
@@ -29261,8 +29262,9 @@ airo:AiCapability a owl:Class ;
     skos:exactMatch nexus:AiTask ;
     skos:inScheme nexus:ai_system .
 
-skos:member a owl:DatatypeProperty ;
+skos:member a owl:ObjectProperty ;
     rdfs:label "hasPart" ;
+    rdfs:range <http://schema.org/Thing> ;
     skos:definition "A relationship where an entity has another entity" ;
     skos:inScheme nexus:common .
 
@@ -29304,7 +29306,7 @@ skos:Collection a owl:Class ;
             owl:minCardinality 0 ;
             owl:onProperty nexus:isDefinedByTaxonomy ],
         [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
+            owl:allValuesFrom <http://schema.org/Thing> ;
             owl:onProperty skos:member ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
@@ -29632,7 +29634,7 @@ airo:License a owl:Class ;
 nexus:Entry a owl:Class ;
     rdfs:label "Entry" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
+            owl:allValuesFrom <http://schema.org/Thing> ;
             owl:onProperty <http://schema.org/isPartOf> ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
@@ -29700,8 +29702,9 @@ nexus:Entry a owl:Class ;
     skos:exactMatch nexus:Entry ;
     skos:inScheme nexus:common .
 
-<http://schema.org/isPartOf> a owl:DatatypeProperty ;
+<http://schema.org/isPartOf> a owl:ObjectProperty ;
     rdfs:label "isPartOf" ;
+    rdfs:range <http://schema.org/Thing> ;
     skos:definition "A relationship where an entity is part of another entity" ;
     skos:inScheme nexus:common .
 
