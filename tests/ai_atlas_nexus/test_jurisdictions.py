@@ -53,11 +53,12 @@ def test_enum_sizes():
 
 
 def test_enum_values_mean_dpv_loc():
+    """International is not in DPV Location, so it has an address of this project's own."""
     sv = SchemaView(_SCHEMA)
     for enum_name in ("Jurisdiction", "SupraNationalJurisdiction", "SubnationalJurisdiction"):
         for code, value in sv.get_enum(enum_name).permissible_values.items():
-            if code != "International":
-                assert value.meaning == f"dpv_loc:{code}", (enum_name, code)
+            prefix = "nexus" if code == "International" else "dpv_loc"
+            assert value.meaning == f"{prefix}:{code}", (enum_name, code)
 
 
 def test_member_names_follow_codes():
