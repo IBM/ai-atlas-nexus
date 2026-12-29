@@ -407,6 +407,8 @@ slots:
     description: >-
       A unique identifier to this instance of the model element. Example identifiers include UUID, URI, URN, etc.
   type:
+    in_subset:
+      - core
     description: The class of this instance, used to select the class when loading data.
     range: string
     designates_type: true
