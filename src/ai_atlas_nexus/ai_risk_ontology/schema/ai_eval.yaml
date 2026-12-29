@@ -359,6 +359,8 @@ classes:
         range: Question
 
   AiEvaluationStandardTaxonomy:
+    in_subset:
+      - extended
     is_a: Taxonomy
     description: A taxonomy of Ai Evaluation Standards
     slots:

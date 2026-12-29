@@ -152,6 +152,8 @@ classes:
       - requiresCapability
 
   AiTaskTaxonomy:
+    in_subset:
+      - extended
     is_a: Taxonomy
     description: A taxonomy of AI Tasks
     slots:
@@ -172,6 +174,8 @@ classes:
       - hasPart
 
   AiTaskGroup:
+    in_subset:
+      - extended
     is_a: Group
     description: A group of AI Tasks.
     class_uri: nexus:AiTaskGroup
