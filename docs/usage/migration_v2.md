@@ -117,6 +117,14 @@ and update them. Regenerate any cached exports.
 - Data: AEF-1, RBI FREE-AI Seven Sutras, OWASP AST10 and MCP Top 10 linkages,
   and a the jurisdictions vocabulary.
 
+## Changes after 2.0.0
+
+2.0.0 does not have these changes. The next release does.
+
+| Change                                                                  | Action                                                                                                                            |
+| ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `LLMIntrinsic` no longer has `implementsCapability` or `hasCapability`. | Remove them from your own intrinsics, which no longer load with them. An intrinsic reaches its capabilities through `hasAdapter`. |
+
 ## Upgrade checklist
 
 1. Pin `ai-atlas-nexus>=2.0.0` and re-lock your environment.
