@@ -107,7 +107,7 @@ groups:
       Following user instructions and evaluating whether generated responses satisfy user-specified constraints.
     isDefinedByTaxonomy: ibm-ai-capabilities
     belongsToDomain: ibm-cap-domain-language
-  - id: ibm-cap-group-uncertainty
+  - id: ibm-cap-group-uncertainty-quantification
     name: Uncertainty Quantification
     type: CapabilityGroup
     description: >-
@@ -262,6 +262,6 @@ entries:
     description: >-
       Calculating how confident the model is about its answer.
     isDefinedByTaxonomy: ibm-ai-capabilities
-    isPartOf: ibm-cap-group-uncertainty
+    isPartOf: ibm-cap-group-uncertainty-quantification
     dateCreated: 2026-05-18
     dateModified: 2026-05-18
