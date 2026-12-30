@@ -9,15 +9,15 @@ taxonomies:
     type: CapabilityTaxonomy
     description: >-
       A comprehensive taxonomy of AI capabilities designed to help practitioners understand, evaluate, and implement
-      foundation model abilities. This framework organizes capabilities into domains and categories, with clear links to
+      foundation model abilities. This framework organizes capabilities into domains and groups, with clear links to
       tasks, benchmarks, and implementation patterns. This taxonomy was informed by analysis of multiple external capability
       frameworks, including BIG-bench capability keywords, HELM evaluation scenarios, and OECD AI Capability Indicators.
     dateCreated: 2025-11-26
-    dateModified: 2025-12-02
+    dateModified: 2026-12-30
 groups:
   - id: ibm-cap-domain-language
     name: Language Understanding and Generation
-    type: CapabilityGroup
+    type: CapabilityDomain
     description: >-
       Capabilities related to processing, understanding, and generating natural language. This includes comprehension of
       written text, semantic understanding, and fluent language production across multiple languages and contexts.
@@ -85,7 +85,7 @@ groups:
     description: >-
       Possessing and applying specialized knowledge across technical, scientific, and professional domains.
     isDefinedByTaxonomy: ibm-ai-capabilities
-    belongsToDomain: ibm-cap-domain-knowledge
+    belongsToDomain: ibm-cap-domain-knowledge-and-learning
   - id: ibm-cap-group-factuality
     name: Factuality and Truthfulness
     type: CapabilityGroup
@@ -100,6 +100,20 @@ groups:
       Writing, understanding, modifying, and explaining code across programming languages.
     isDefinedByTaxonomy: ibm-ai-capabilities
     belongsToDomain: ibm-cap-domain-creativity
+  - id: ibm-cap-group-instruction-following
+    name: Instruction Following
+    type: CapabilityGroup
+    description: >-
+      Following user instructions and evaluating whether generated responses satisfy user-specified constraints.
+    isDefinedByTaxonomy: ibm-ai-capabilities
+    belongsToDomain: ibm-cap-domain-language
+  - id: ibm-cap-group-uncertainty
+    name: Uncertainty Quantification
+    type: CapabilityGroup
+    description: >-
+      Estimating, calibrating, and communicating how confident a model is about its outputs.
+    isDefinedByTaxonomy: ibm-ai-capabilities
+    belongsToDomain: ibm-cap-domain-robustness
 entries:
   - id: ibm-cap-reading-comprehension
     name: Reading Comprehension
@@ -176,7 +190,7 @@ entries:
       medicine, law, science, and engineering. Sources: Related to BIG-bench domain-specific tasks (e.g., medical, legal,
       scientific knowledge tasks) and OECD \"Knowledge representation\" subdomain.
     isDefinedByTaxonomy: ibm-ai-capabilities
-    isPartOf: ibm-cap-domain-knowledge-and-learning
+    isPartOf: ibm-cap-group-domain-knowledge
     dateCreated: 2025-11-26
     dateModified: 2025-12-02
   - id: ibm-cap-common-sense-reasoning
@@ -239,7 +253,7 @@ entries:
     description: >-
       Evaluating whether LLM-generated responses satisfy user-specified constraints.
     isDefinedByTaxonomy: ibm-ai-capabilities
-    isPartOf: ibm-cap-domain-language
+    isPartOf: ibm-cap-group-instruction-following
     dateCreated: 2026-05-18
     dateModified: 2026-05-18
   - id: ibm-cap-uncertainty
@@ -248,6 +262,6 @@ entries:
     description: >-
       Calculating how confident the model is about its answer.
     isDefinedByTaxonomy: ibm-ai-capabilities
-    isPartOf: ibm-cap-domain-language
+    isPartOf: ibm-cap-group-uncertainty
     dateCreated: 2026-05-18
     dateModified: 2026-05-18
