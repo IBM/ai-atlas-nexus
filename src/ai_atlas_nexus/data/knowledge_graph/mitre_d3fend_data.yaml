@@ -1,0 +1,303 @@
+documents:
+  - id: mitre-d3fend-ontology-1.7.0
+    name: MITRE D3FEND ontology, release 1.7.0
+    description: >-
+      The D3FEND knowledge graph of cybersecurity countermeasures, release
+      1.7.0 published 2026-12-21.
+    author: The MITRE Corporation
+    url: https://github.com/d3fend/d3fend-ontology/releases/tag/1.7.0
+    hasLicense: license-mit
+
+taxonomies:
+  - id: mitre-d3fend
+    name: MITRE D3FEND Defensive Techniques
+    type: RiskControlGroupTaxonomy
+    description: >-
+      Defensive techniques from MITRE D3FEND. Only the techniques that a
+      mapping in this repository refers to are recorded here.
+    url: https://d3fend.mitre.org/
+    version: "1.7.0"
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    hasLicense: license-mit
+
+actions:
+  - id: AccessMediation
+    name: Access Mediation
+    description: >-
+      Access mediation is the process of granting or denying specific requests to: 1)
+      obtain and use information and related information processing services; and 2)
+      enter specific physical facilities (e.g., Federal buildings, military
+      establishments, border crossing entrances). Access mediation decisions should
+      enforce least privilege by granting access for scoped durations to prevent
+      privilege creep and, where applicable, implement just-in-time (JIT) access. Denial
+      decisions may prevent initial access or terminate access that has already been
+      granted, ensuring continuous enforcement of security policies.
+    url: https://d3fend.mitre.org/technique/d3f:AccessMediation/
+    notes:
+      - "D3FEND id: D3-AMED"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: AccessPolicyAdministration
+    name: Access Policy Administration
+    description: >-
+      Access policy administration is the systematic process of defining, implementing,
+      and managing access control policies that dictate user permissions to resources.
+    url: https://d3fend.mitre.org/technique/d3f:AccessPolicyAdministration/
+    notes:
+      - "D3FEND id: D3-APA"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: AgentAuthentication
+    name: Agent Authentication
+    description: >-
+      Agent authentication is the process of verifying the identities of agents to
+      ensure they are authorized and trustworthy participants within a system.
+    url: https://d3fend.mitre.org/technique/d3f:AgentAuthentication/
+    notes:
+      - "D3FEND id: D3-AA"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: AssetVulnerabilityEnumeration
+    name: Asset Vulnerability Enumeration
+    description: >-
+      Asset vulnerability enumeration enriches inventory items with knowledge
+      identifying their vulnerabilities.
+    url: https://d3fend.mitre.org/technique/d3f:AssetVulnerabilityEnumeration/
+    notes:
+      - "D3FEND id: D3-AVE"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: ContentQuarantine
+    name: Content Quarantine
+    description: >-
+      Transfer content that does not comply with policy to a quarantine zone.
+    url: https://d3fend.mitre.org/technique/d3f:ContentQuarantine/
+    notes:
+      - "D3FEND id: D3-CQ"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: ContentValidation
+    name: Content Validation
+    description: >-
+      Verify and validate contents complies with policy
+    url: https://d3fend.mitre.org/technique/d3f:ContentValidation/
+    notes:
+      - "D3FEND id: D3-CV"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: DataInventory
+    name: Data Inventory
+    description: >-
+      Data inventorying identifies and records the schemas, formats, volumes, and
+      locations of data stored and used on the organization's architecture.
+    url: https://d3fend.mitre.org/technique/d3f:DataInventory/
+    notes:
+      - "D3FEND id: D3-DI"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: DecoyNetworkResource
+    name: Decoy Network Resource
+    description: >-
+      Deploying a network resource for the purposes of deceiving an adversary.
+    url: https://d3fend.mitre.org/technique/d3f:DecoyNetworkResource/
+    notes:
+      - "D3FEND id: D3-DNR"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: DecoyUserCredential
+    name: Decoy User Credential
+    description: >-
+      A Credential created for the purpose of deceiving an adversary.
+    url: https://d3fend.mitre.org/technique/d3f:DecoyUserCredential/
+    notes:
+      - "D3FEND id: D3-DUC"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: DiskEncryption
+    name: Disk Encryption
+    description: >-
+      Encrypting a hard disk partition to prevent cleartext access to a file system.
+    url: https://d3fend.mitre.org/technique/d3f:DiskEncryption/
+    notes:
+      - "D3FEND id: D3-DENCR"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: DriverLoadIntegrityChecking
+    name: Driver Load Integrity Checking
+    description: >-
+      Ensuring the integrity of drivers loaded during initialization of the operating
+      system.
+    url: https://d3fend.mitre.org/technique/d3f:DriverLoadIntegrityChecking/
+    notes:
+      - "D3FEND id: D3-DLIC"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: EncryptedTunnels
+    name: Encrypted Tunnels
+    description: >-
+      Encrypted encapsulation of routable network traffic.
+    url: https://d3fend.mitre.org/technique/d3f:EncryptedTunnels/
+    notes:
+      - "D3FEND id: D3-ET"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: ExecutableAllowlisting
+    name: Executable Allowlisting
+    description: >-
+      Using a digital signature to authenticate a file before opening.
+    url: https://d3fend.mitre.org/technique/d3f:ExecutableAllowlisting/
+    notes:
+      - "D3FEND id: D3-EAL"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: ExecutionIsolation
+    name: Execution Isolation
+    description: >-
+      Execution Isolation techniques prevent application processes from accessing
+      non-essential system resources, such as memory, devices, or files.
+    url: https://d3fend.mitre.org/technique/d3f:ExecutionIsolation/
+    notes:
+      - "D3FEND id: D3-EI"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: FileContentAnalysis
+    name: File Content Analysis
+    description: >-
+      Employing a pattern matching algorithm to statically analyze the content of files.
+    url: https://d3fend.mitre.org/technique/d3f:FileContentAnalysis/
+    notes:
+      - "D3FEND id: D3-FCOA"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: FileEncryption
+    name: File Encryption
+    description: >-
+      Encrypting a file using a cryptographic key.
+    url: https://d3fend.mitre.org/technique/d3f:FileEncryption/
+    notes:
+      - "D3FEND id: D3-FE"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: MessageEncryption
+    name: Message Encryption
+    description: >-
+      Encrypting a message body using a cryptographic key.
+    url: https://d3fend.mitre.org/technique/d3f:MessageEncryption/
+    notes:
+      - "D3FEND id: D3-MENCR"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: NetworkIsolation
+    name: Network Isolation
+    description: >-
+      Network Isolation techniques prevent network hosts from accessing non-essential
+      system network resources.
+    url: https://d3fend.mitre.org/technique/d3f:NetworkIsolation/
+    notes:
+      - "D3FEND id: D3-NI"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: ServiceBinaryVerification
+    name: Service Binary Verification
+    description: >-
+      Analyzing changes in service binary files by comparing to a source of truth.
+    url: https://d3fend.mitre.org/technique/d3f:ServiceBinaryVerification/
+    notes:
+      - "D3FEND id: D3-SBV"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: SoftwareInventory
+    name: Software Inventory
+    description: >-
+      Software inventorying identifies and records the software items in the
+      organization's architecture.
+    url: https://d3fend.mitre.org/technique/d3f:SoftwareInventory/
+    notes:
+      - "D3FEND id: D3-SWI"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: SystemCallFiltering
+    name: System Call Filtering
+    description: >-
+      Controlling access to local computer system resources with kernel-level
+      capabilities.
+    url: https://d3fend.mitre.org/technique/d3f:SystemCallFiltering/
+    notes:
+      - "D3FEND id: D3-SCF"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action
+
+  - id: UserAccountPermissions
+    name: User Account Permissions
+    description: >-
+      Restricting a user account's access to resources.
+    url: https://d3fend.mitre.org/technique/d3f:UserAccountPermissions/
+    notes:
+      - "D3FEND id: D3-UAP"
+    isDefinedByTaxonomy: mitre-d3fend
+    hasDocumentation:
+      - mitre-d3fend-ontology-1.7.0
+    type: Action

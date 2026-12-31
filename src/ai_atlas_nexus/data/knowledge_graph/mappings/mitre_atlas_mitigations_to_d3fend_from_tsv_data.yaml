@@ -1,0 +1,201 @@
+actions:
+  - id: AML.M0005
+    related_mappings:
+      - AccessPolicyAdministration
+    type: Action
+  - id: AccessPolicyAdministration
+    related_mappings:
+      - AML.M0005
+    type: Action
+  - id: AML.M0007
+    narrow_mappings:
+      - ContentQuarantine
+    type: Action
+  - id: ContentQuarantine
+    broad_mappings:
+      - AML.M0007
+    type: Action
+  - id: AML.M0007
+    related_mappings:
+      - ContentValidation
+    type: Action
+  - id: ContentValidation
+    related_mappings:
+      - AML.M0007
+    type: Action
+  - id: AML.M0011
+    related_mappings:
+      - SystemCallFiltering
+    type: Action
+  - id: SystemCallFiltering
+    related_mappings:
+      - AML.M0011
+    type: Action
+  - id: AML.M0012
+    related_mappings:
+      - DiskEncryption
+    type: Action
+  - id: DiskEncryption
+    related_mappings:
+      - AML.M0012
+    type: Action
+  - id: AML.M0012
+    related_mappings:
+      - EncryptedTunnels
+    type: Action
+  - id: EncryptedTunnels
+    related_mappings:
+      - AML.M0012
+    type: Action
+  - id: AML.M0012
+    related_mappings:
+      - FileEncryption
+    type: Action
+  - id: FileEncryption
+    related_mappings:
+      - AML.M0012
+    type: Action
+  - id: AML.M0012
+    related_mappings:
+      - MessageEncryption
+    type: Action
+  - id: MessageEncryption
+    related_mappings:
+      - AML.M0012
+    type: Action
+  - id: AML.M0013
+    related_mappings:
+      - DriverLoadIntegrityChecking
+    type: Action
+  - id: DriverLoadIntegrityChecking
+    related_mappings:
+      - AML.M0013
+    type: Action
+  - id: AML.M0013
+    related_mappings:
+      - ExecutableAllowlisting
+    type: Action
+  - id: ExecutableAllowlisting
+    related_mappings:
+      - AML.M0013
+    type: Action
+  - id: AML.M0013
+    related_mappings:
+      - ServiceBinaryVerification
+    type: Action
+  - id: ServiceBinaryVerification
+    related_mappings:
+      - AML.M0013
+    type: Action
+  - id: AML.M0014
+    related_mappings:
+      - ExecutableAllowlisting
+    type: Action
+  - id: ExecutableAllowlisting
+    related_mappings:
+      - AML.M0014
+    type: Action
+  - id: AML.M0016
+    narrow_mappings:
+      - FileContentAnalysis
+    type: Action
+  - id: FileContentAnalysis
+    broad_mappings:
+      - AML.M0016
+    type: Action
+  - id: AML.M0016
+    related_mappings:
+      - AssetVulnerabilityEnumeration
+    type: Action
+  - id: AssetVulnerabilityEnumeration
+    related_mappings:
+      - AML.M0016
+    type: Action
+  - id: AML.M0019
+    narrow_mappings:
+      - AgentAuthentication
+    type: Action
+  - id: AgentAuthentication
+    broad_mappings:
+      - AML.M0019
+    type: Action
+  - id: AML.M0023
+    narrow_mappings:
+      - DataInventory
+    type: Action
+  - id: DataInventory
+    broad_mappings:
+      - AML.M0023
+    type: Action
+  - id: AML.M0023
+    narrow_mappings:
+      - SoftwareInventory
+    type: Action
+  - id: SoftwareInventory
+    broad_mappings:
+      - AML.M0023
+    type: Action
+  - id: AML.M0026
+    related_mappings:
+      - UserAccountPermissions
+    type: Action
+  - id: UserAccountPermissions
+    related_mappings:
+      - AML.M0026
+    type: Action
+  - id: AML.M0027
+    related_mappings:
+      - UserAccountPermissions
+    type: Action
+  - id: UserAccountPermissions
+    related_mappings:
+      - AML.M0027
+    type: Action
+  - id: AML.M0028
+    related_mappings:
+      - AccessMediation
+    type: Action
+  - id: AccessMediation
+    related_mappings:
+      - AML.M0028
+    type: Action
+  - id: AML.M0032
+    narrow_mappings:
+      - ExecutionIsolation
+    type: Action
+  - id: ExecutionIsolation
+    broad_mappings:
+      - AML.M0032
+    type: Action
+  - id: AML.M0032
+    narrow_mappings:
+      - NetworkIsolation
+    type: Action
+  - id: NetworkIsolation
+    broad_mappings:
+      - AML.M0032
+    type: Action
+  - id: AML.M0033
+    related_mappings:
+      - ContentValidation
+    type: Action
+  - id: ContentValidation
+    related_mappings:
+      - AML.M0033
+    type: Action
+  - id: AML.M0039
+    narrow_mappings:
+      - DecoyNetworkResource
+    type: Action
+  - id: DecoyNetworkResource
+    broad_mappings:
+      - AML.M0039
+    type: Action
+  - id: AML.M0039
+    narrow_mappings:
+      - DecoyUserCredential
+    type: Action
+  - id: DecoyUserCredential
+    broad_mappings:
+      - AML.M0039
+    type: Action
